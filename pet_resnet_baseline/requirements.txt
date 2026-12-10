@@ -1,0 +1,8 @@
+# 注：torch 与 torchvision 请直接使用你 D:\deeplearning 中已配好的 PyTorch 环境，无需重复安装。
+# 若缺少以下常规科学计算/绘图库，可运行：pip install -r requirements.txt
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+Pillow>=9.5.0
+tqdm>=4.65.0
