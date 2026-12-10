@@ -1,0 +1,270 @@
+{
+  "arch": "resnet50",
+  "top_k": 20,
+  "prior_similar_groups": {
+    "梗犬类（体型/脸型/短毛相近）": [
+      "american_pit_bull_terrier",
+      "staffordshire_bull_terrier",
+      "american_bulldog",
+      "boxer"
+    ],
+    "重点色长毛猫（毛色与面部色块相近）": [
+      "Birman",
+      "Ragdoll",
+      "Siamese"
+    ],
+    "蓝灰短毛猫（毛色高度相近）": [
+      "British_Shorthair",
+      "Russian_Blue"
+    ],
+    "斑纹短毛猫（条纹/斑点纹理相近）": [
+      "Abyssinian",
+      "Bengal",
+      "Egyptian_Mau"
+    ],
+    "大型白色长毛犬（毛色与轮廓相近）": [
+      "great_pyrenees",
+      "samoyed"
+    ],
+    "垂耳猎犬/獚犬类（耳形与毛质相近）": [
+      "basset_hound",
+      "beagle",
+      "english_cocker_spaniel",
+      "english_setter"
+    ],
+    "小型犬（体型/耳形/头部轮廓相近）": [
+      "chihuahua",
+      "miniature_pinscher",
+      "japanese_chin",
+      "pomeranian",
+      "yorkshire_terrier"
+    ],
+    "长毛牧羊/玩具犬（长毛纹理相近）": [
+      "havanese",
+      "wheaten_terrier",
+      "scottish_terrier"
+    ]
+  },
+  "top_similar_pairs": [
+    {
+      "rank": 1,
+      "breed_a": "British_Shorthair",
+      "breed_b": "Russian_Blue",
+      "label_a": 9,
+      "label_b": 27,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.9479,
+      "prior_group": "蓝灰短毛猫（毛色高度相近）"
+    },
+    {
+      "rank": 2,
+      "breed_a": "Abyssinian",
+      "breed_b": "Russian_Blue",
+      "label_a": 0,
+      "label_b": 27,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.9074,
+      "prior_group": ""
+    },
+    {
+      "rank": 3,
+      "breed_a": "Abyssinian",
+      "breed_b": "Bengal",
+      "label_a": 0,
+      "label_b": 5,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.8664,
+      "prior_group": "斑纹短毛猫（条纹/斑点纹理相近）"
+    },
+    {
+      "rank": 4,
+      "breed_a": "Birman",
+      "breed_b": "Siamese",
+      "label_a": 6,
+      "label_b": 32,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.8643,
+      "prior_group": "重点色长毛猫（毛色与面部色块相近）"
+    },
+    {
+      "rank": 5,
+      "breed_a": "Abyssinian",
+      "breed_b": "British_Shorthair",
+      "label_a": 0,
+      "label_b": 9,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.8504,
+      "prior_group": ""
+    },
+    {
+      "rank": 6,
+      "breed_a": "american_pit_bull_terrier",
+      "breed_b": "staffordshire_bull_terrier",
+      "label_a": 2,
+      "label_b": 34,
+      "species_pair": "dog-dog",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.8476,
+      "prior_group": "梗犬类（体型/脸型/短毛相近）"
+    },
+    {
+      "rank": 7,
+      "breed_a": "Bengal",
+      "breed_b": "Egyptian_Mau",
+      "label_a": 5,
+      "label_b": 11,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.8329,
+      "prior_group": "斑纹短毛猫（条纹/斑点纹理相近）"
+    },
+    {
+      "rank": 8,
+      "breed_a": "Birman",
+      "breed_b": "Ragdoll",
+      "label_a": 6,
+      "label_b": 26,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.8193,
+      "prior_group": "重点色长毛猫（毛色与面部色块相近）"
+    },
+    {
+      "rank": 9,
+      "breed_a": "american_bulldog",
+      "breed_b": "boxer",
+      "label_a": 1,
+      "label_b": 8,
+      "species_pair": "dog-dog",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.8182,
+      "prior_group": "梗犬类（体型/脸型/短毛相近）"
+    },
+    {
+      "rank": 10,
+      "breed_a": "British_Shorthair",
+      "breed_b": "Maine_Coon",
+      "label_a": 9,
+      "label_b": 20,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.808,
+      "prior_group": ""
+    },
+    {
+      "rank": 11,
+      "breed_a": "Bengal",
+      "breed_b": "Russian_Blue",
+      "label_a": 5,
+      "label_b": 27,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7952,
+      "prior_group": ""
+    },
+    {
+      "rank": 12,
+      "breed_a": "Bengal",
+      "breed_b": "Maine_Coon",
+      "label_a": 5,
+      "label_b": 20,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7813,
+      "prior_group": ""
+    },
+    {
+      "rank": 13,
+      "breed_a": "Bengal",
+      "breed_b": "British_Shorthair",
+      "label_a": 5,
+      "label_b": 9,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7625,
+      "prior_group": ""
+    },
+    {
+      "rank": 14,
+      "breed_a": "Bombay",
+      "breed_b": "Russian_Blue",
+      "label_a": 7,
+      "label_b": 27,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7578,
+      "prior_group": ""
+    },
+    {
+      "rank": 15,
+      "breed_a": "British_Shorthair",
+      "breed_b": "Ragdoll",
+      "label_a": 9,
+      "label_b": 26,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7574,
+      "prior_group": ""
+    },
+    {
+      "rank": 16,
+      "breed_a": "american_bulldog",
+      "breed_b": "american_pit_bull_terrier",
+      "label_a": 1,
+      "label_b": 2,
+      "species_pair": "dog-dog",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7569,
+      "prior_group": "梗犬类（体型/脸型/短毛相近）"
+    },
+    {
+      "rank": 17,
+      "breed_a": "Maine_Coon",
+      "breed_b": "Ragdoll",
+      "label_a": 20,
+      "label_b": 26,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7548,
+      "prior_group": ""
+    },
+    {
+      "rank": 18,
+      "breed_a": "Abyssinian",
+      "breed_b": "Maine_Coon",
+      "label_a": 0,
+      "label_b": 20,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7524,
+      "prior_group": ""
+    },
+    {
+      "rank": 19,
+      "breed_a": "american_bulldog",
+      "breed_b": "staffordshire_bull_terrier",
+      "label_a": 1,
+      "label_b": 34,
+      "species_pair": "dog-dog",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7515,
+      "prior_group": "梗犬类（体型/脸型/短毛相近）"
+    },
+    {
+      "rank": 20,
+      "breed_a": "Bombay",
+      "breed_b": "British_Shorthair",
+      "label_a": 7,
+      "label_b": 9,
+      "species_pair": "cat-cat",
+      "same_species": true,
+      "pretrain_cosine_sim": 0.7469,
+      "prior_group": ""
+    }
+  ]
+}

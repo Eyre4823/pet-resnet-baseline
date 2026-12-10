@@ -1,0 +1,2 @@
+﻿split,image_id,path,breed,error
+trainval,shiba_inu_19,D:\deeplearning\pet_resnet_baseline\pet_resnet_baseline\data\raw\oxford-iiit-pet\images\shiba_inu_19.jpg,shiba_inu,cannot identify image file 'D:\\deeplearning\\pet_resnet_baseline\\pet_resnet_baseline\\data\\raw\\oxford-iiit-pet\\images\\shiba_inu_19.jpg'

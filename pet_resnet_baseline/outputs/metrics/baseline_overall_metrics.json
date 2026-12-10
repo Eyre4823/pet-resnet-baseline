@@ -1,0 +1,29 @@
+{
+  "arch": "resnet50",
+  "checkpoint": "D:\\deeplearning\\pet_resnet_baseline\\pet_resnet_baseline\\outputs\\checkpoints\\resnet50_baseline_best.pth",
+  "best_epoch": 13,
+  "val": {
+    "num_samples": 736,
+    "top1_acc": 94.43,
+    "top5_acc": 99.46,
+    "macro_f1": 94.48,
+    "weighted_f1": 94.46,
+    "macro_precision": 95.17,
+    "macro_recall": 94.45,
+    "cat_top1_acc": 92.02,
+    "dog_top1_acc": 95.58,
+    "num_errors": 41
+  },
+  "test": {
+    "num_samples": 3669,
+    "top1_acc": 91.77,
+    "top5_acc": 99.1,
+    "macro_f1": 91.67,
+    "weighted_f1": 91.72,
+    "macro_precision": 91.97,
+    "macro_recall": 91.74,
+    "cat_top1_acc": 87.32,
+    "dog_top1_acc": 93.89,
+    "num_errors": 302
+  }
+}

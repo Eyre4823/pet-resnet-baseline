@@ -1,0 +1,737 @@
+﻿image_id,rel_path,breed,class_name,label,species,width,height,aspect_ratio,color_mode,official_split
+Abyssinian_1,data/raw/oxford-iiit-pet/images/Abyssinian_1.jpg,Abyssinian,Abyssinian,0,cat,600,400,1.5,RGB,trainval
+Abyssinian_101,data/raw/oxford-iiit-pet/images/Abyssinian_101.jpg,Abyssinian,Abyssinian,0,cat,450,313,1.4377,RGB,trainval
+Abyssinian_102,data/raw/oxford-iiit-pet/images/Abyssinian_102.jpg,Abyssinian,Abyssinian,0,cat,500,465,1.0753,RGB,trainval
+Abyssinian_11,data/raw/oxford-iiit-pet/images/Abyssinian_11.jpg,Abyssinian,Abyssinian,0,cat,192,288,0.6667,RGB,trainval
+Abyssinian_113,data/raw/oxford-iiit-pet/images/Abyssinian_113.jpg,Abyssinian,Abyssinian,0,cat,640,425,1.5059,RGB,trainval
+Abyssinian_119,data/raw/oxford-iiit-pet/images/Abyssinian_119.jpg,Abyssinian,Abyssinian,0,cat,300,297,1.0101,RGB,trainval
+Abyssinian_121,data/raw/oxford-iiit-pet/images/Abyssinian_121.jpg,Abyssinian,Abyssinian,0,cat,242,233,1.0386,RGB,trainval
+Abyssinian_127,data/raw/oxford-iiit-pet/images/Abyssinian_127.jpg,Abyssinian,Abyssinian,0,cat,266,400,0.665,RGB,trainval
+Abyssinian_134,data/raw/oxford-iiit-pet/images/Abyssinian_134.jpg,Abyssinian,Abyssinian,0,cat,500,440,1.1364,RGB,trainval
+Abyssinian_149,data/raw/oxford-iiit-pet/images/Abyssinian_149.jpg,Abyssinian,Abyssinian,0,cat,500,375,1.3333,RGB,trainval
+Abyssinian_155,data/raw/oxford-iiit-pet/images/Abyssinian_155.jpg,Abyssinian,Abyssinian,0,cat,581,371,1.566,RGB,trainval
+Abyssinian_156,data/raw/oxford-iiit-pet/images/Abyssinian_156.jpg,Abyssinian,Abyssinian,0,cat,500,348,1.4368,RGB,trainval
+Abyssinian_159,data/raw/oxford-iiit-pet/images/Abyssinian_159.jpg,Abyssinian,Abyssinian,0,cat,305,201,1.5174,RGB,trainval
+Abyssinian_168,data/raw/oxford-iiit-pet/images/Abyssinian_168.jpg,Abyssinian,Abyssinian,0,cat,400,272,1.4706,RGB,trainval
+Abyssinian_170,data/raw/oxford-iiit-pet/images/Abyssinian_170.jpg,Abyssinian,Abyssinian,0,cat,1600,1200,1.3333,RGB,trainval
+Abyssinian_179,data/raw/oxford-iiit-pet/images/Abyssinian_179.jpg,Abyssinian,Abyssinian,0,cat,263,360,0.7306,RGB,trainval
+Abyssinian_181,data/raw/oxford-iiit-pet/images/Abyssinian_181.jpg,Abyssinian,Abyssinian,0,cat,198,320,0.6188,RGB,trainval
+Abyssinian_182,data/raw/oxford-iiit-pet/images/Abyssinian_182.jpg,Abyssinian,Abyssinian,0,cat,500,375,1.3333,RGB,trainval
+Abyssinian_183,data/raw/oxford-iiit-pet/images/Abyssinian_183.jpg,Abyssinian,Abyssinian,0,cat,400,300,1.3333,RGB,trainval
+Abyssinian_191,data/raw/oxford-iiit-pet/images/Abyssinian_191.jpg,Abyssinian,Abyssinian,0,cat,300,224,1.3393,RGB,trainval
+american_bulldog_104,data/raw/oxford-iiit-pet/images/american_bulldog_104.jpg,american_bulldog,American Bulldog,1,dog,500,332,1.506,RGB,trainval
+american_bulldog_106,data/raw/oxford-iiit-pet/images/american_bulldog_106.jpg,american_bulldog,American Bulldog,1,dog,325,500,0.65,RGB,trainval
+american_bulldog_107,data/raw/oxford-iiit-pet/images/american_bulldog_107.jpg,american_bulldog,American Bulldog,1,dog,376,500,0.752,RGB,trainval
+american_bulldog_110,data/raw/oxford-iiit-pet/images/american_bulldog_110.jpg,american_bulldog,American Bulldog,1,dog,500,441,1.1338,RGB,trainval
+american_bulldog_12,data/raw/oxford-iiit-pet/images/american_bulldog_12.jpg,american_bulldog,American Bulldog,1,dog,500,333,1.5015,RGB,trainval
+american_bulldog_120,data/raw/oxford-iiit-pet/images/american_bulldog_120.jpg,american_bulldog,American Bulldog,1,dog,500,334,1.497,RGB,trainval
+american_bulldog_125,data/raw/oxford-iiit-pet/images/american_bulldog_125.jpg,american_bulldog,American Bulldog,1,dog,500,465,1.0753,RGB,trainval
+american_bulldog_13,data/raw/oxford-iiit-pet/images/american_bulldog_13.jpg,american_bulldog,American Bulldog,1,dog,500,333,1.5015,RGB,trainval
+american_bulldog_130,data/raw/oxford-iiit-pet/images/american_bulldog_130.jpg,american_bulldog,American Bulldog,1,dog,420,500,0.84,RGB,trainval
+american_bulldog_131,data/raw/oxford-iiit-pet/images/american_bulldog_131.jpg,american_bulldog,American Bulldog,1,dog,500,376,1.3298,RGB,trainval
+american_bulldog_133,data/raw/oxford-iiit-pet/images/american_bulldog_133.jpg,american_bulldog,American Bulldog,1,dog,500,334,1.497,RGB,trainval
+american_bulldog_137,data/raw/oxford-iiit-pet/images/american_bulldog_137.jpg,american_bulldog,American Bulldog,1,dog,500,333,1.5015,RGB,trainval
+american_bulldog_143,data/raw/oxford-iiit-pet/images/american_bulldog_143.jpg,american_bulldog,American Bulldog,1,dog,500,333,1.5015,RGB,trainval
+american_bulldog_164,data/raw/oxford-iiit-pet/images/american_bulldog_164.jpg,american_bulldog,American Bulldog,1,dog,500,375,1.3333,RGB,trainval
+american_bulldog_175,data/raw/oxford-iiit-pet/images/american_bulldog_175.jpg,american_bulldog,American Bulldog,1,dog,291,331,0.8792,RGB,trainval
+american_bulldog_176,data/raw/oxford-iiit-pet/images/american_bulldog_176.jpg,american_bulldog,American Bulldog,1,dog,500,333,1.5015,RGB,trainval
+american_bulldog_184,data/raw/oxford-iiit-pet/images/american_bulldog_184.jpg,american_bulldog,American Bulldog,1,dog,500,333,1.5015,RGB,trainval
+american_bulldog_19,data/raw/oxford-iiit-pet/images/american_bulldog_19.jpg,american_bulldog,American Bulldog,1,dog,500,333,1.5015,RGB,trainval
+american_bulldog_199,data/raw/oxford-iiit-pet/images/american_bulldog_199.jpg,american_bulldog,American Bulldog,1,dog,500,334,1.497,RGB,trainval
+american_bulldog_200,data/raw/oxford-iiit-pet/images/american_bulldog_200.jpg,american_bulldog,American Bulldog,1,dog,500,319,1.5674,RGB,trainval
+american_pit_bull_terrier_100,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_100.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,333,500,0.666,RGB,trainval
+american_pit_bull_terrier_101,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_101.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,397,500,0.794,RGB,trainval
+american_pit_bull_terrier_115,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_115.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,191,300,0.6367,RGB,trainval
+american_pit_bull_terrier_117,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_117.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,199,1.5075,RGB,trainval
+american_pit_bull_terrier_121,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_121.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,299,300,0.9967,RGB,trainval
+american_pit_bull_terrier_129,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_129.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,214,300,0.7133,RGB,trainval
+american_pit_bull_terrier_13,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_13.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,375,500,0.75,RGB,trainval
+american_pit_bull_terrier_134,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_134.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,252,1.1905,RGB,trainval
+american_pit_bull_terrier_14,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_14.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,500,475,1.0526,RGB,trainval
+american_pit_bull_terrier_148,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_148.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,225,1.3333,RGB,trainval
+american_pit_bull_terrier_150,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_150.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,225,300,0.75,RGB,trainval
+american_pit_bull_terrier_161,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_161.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,258,300,0.86,RGB,trainval
+american_pit_bull_terrier_162,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_162.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,225,1.3333,RGB,trainval
+american_pit_bull_terrier_163,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_163.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,225,1.3333,RGB,trainval
+american_pit_bull_terrier_168,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_168.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,288,300,0.96,RGB,trainval
+american_pit_bull_terrier_181,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_181.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,300,1.0,RGB,trainval
+american_pit_bull_terrier_182,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_182.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,224,1.3393,RGB,trainval
+american_pit_bull_terrier_183,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_183.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,225,300,0.75,RGB,trainval
+american_pit_bull_terrier_187,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_187.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,300,1.0,RGB,trainval
+american_pit_bull_terrier_188,data/raw/oxford-iiit-pet/images/american_pit_bull_terrier_188.jpg,american_pit_bull_terrier,American Pit Bull Terrier,2,dog,300,225,1.3333,RGB,trainval
+basset_hound_103,data/raw/oxford-iiit-pet/images/basset_hound_103.jpg,basset_hound,Basset Hound,3,dog,500,327,1.5291,RGB,trainval
+basset_hound_107,data/raw/oxford-iiit-pet/images/basset_hound_107.jpg,basset_hound,Basset Hound,3,dog,375,500,0.75,RGB,trainval
+basset_hound_11,data/raw/oxford-iiit-pet/images/basset_hound_11.jpg,basset_hound,Basset Hound,3,dog,375,500,0.75,RGB,trainval
+basset_hound_117,data/raw/oxford-iiit-pet/images/basset_hound_117.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_119,data/raw/oxford-iiit-pet/images/basset_hound_119.jpg,basset_hound,Basset Hound,3,dog,500,375,1.3333,RGB,trainval
+basset_hound_124,data/raw/oxford-iiit-pet/images/basset_hound_124.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_125,data/raw/oxford-iiit-pet/images/basset_hound_125.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_127,data/raw/oxford-iiit-pet/images/basset_hound_127.jpg,basset_hound,Basset Hound,3,dog,500,375,1.3333,RGB,trainval
+basset_hound_134,data/raw/oxford-iiit-pet/images/basset_hound_134.jpg,basset_hound,Basset Hound,3,dog,500,375,1.3333,RGB,trainval
+basset_hound_143,data/raw/oxford-iiit-pet/images/basset_hound_143.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_146,data/raw/oxford-iiit-pet/images/basset_hound_146.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_149,data/raw/oxford-iiit-pet/images/basset_hound_149.jpg,basset_hound,Basset Hound,3,dog,288,360,0.8,RGB,trainval
+basset_hound_153,data/raw/oxford-iiit-pet/images/basset_hound_153.jpg,basset_hound,Basset Hound,3,dog,500,375,1.3333,RGB,trainval
+basset_hound_155,data/raw/oxford-iiit-pet/images/basset_hound_155.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_158,data/raw/oxford-iiit-pet/images/basset_hound_158.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_162,data/raw/oxford-iiit-pet/images/basset_hound_162.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_169,data/raw/oxford-iiit-pet/images/basset_hound_169.jpg,basset_hound,Basset Hound,3,dog,500,333,1.5015,RGB,trainval
+basset_hound_178,data/raw/oxford-iiit-pet/images/basset_hound_178.jpg,basset_hound,Basset Hound,3,dog,500,375,1.3333,RGB,trainval
+basset_hound_182,data/raw/oxford-iiit-pet/images/basset_hound_182.jpg,basset_hound,Basset Hound,3,dog,357,500,0.714,RGB,trainval
+basset_hound_187,data/raw/oxford-iiit-pet/images/basset_hound_187.jpg,basset_hound,Basset Hound,3,dog,403,500,0.806,RGB,trainval
+beagle_104,data/raw/oxford-iiit-pet/images/beagle_104.jpg,beagle,Beagle,4,dog,500,333,1.5015,RGB,trainval
+beagle_105,data/raw/oxford-iiit-pet/images/beagle_105.jpg,beagle,Beagle,4,dog,500,395,1.2658,RGB,trainval
+beagle_108,data/raw/oxford-iiit-pet/images/beagle_108.jpg,beagle,Beagle,4,dog,333,500,0.666,RGB,trainval
+beagle_112,data/raw/oxford-iiit-pet/images/beagle_112.jpg,beagle,Beagle,4,dog,333,500,0.666,RGB,trainval
+beagle_115,data/raw/oxford-iiit-pet/images/beagle_115.jpg,beagle,Beagle,4,dog,500,343,1.4577,RGB,trainval
+beagle_116,data/raw/oxford-iiit-pet/images/beagle_116.jpg,beagle,Beagle,4,dog,500,334,1.497,RGB,trainval
+beagle_118,data/raw/oxford-iiit-pet/images/beagle_118.jpg,beagle,Beagle,4,dog,500,336,1.4881,RGB,trainval
+beagle_129,data/raw/oxford-iiit-pet/images/beagle_129.jpg,beagle,Beagle,4,dog,332,500,0.664,RGB,trainval
+beagle_139,data/raw/oxford-iiit-pet/images/beagle_139.jpg,beagle,Beagle,4,dog,375,500,0.75,RGB,trainval
+beagle_14,data/raw/oxford-iiit-pet/images/beagle_14.jpg,beagle,Beagle,4,dog,334,500,0.668,RGB,trainval
+beagle_145,data/raw/oxford-iiit-pet/images/beagle_145.jpg,beagle,Beagle,4,dog,334,500,0.668,RGB,trainval
+beagle_150,data/raw/oxford-iiit-pet/images/beagle_150.jpg,beagle,Beagle,4,dog,500,361,1.385,RGB,trainval
+beagle_152,data/raw/oxford-iiit-pet/images/beagle_152.jpg,beagle,Beagle,4,dog,500,375,1.3333,RGB,trainval
+beagle_155,data/raw/oxford-iiit-pet/images/beagle_155.jpg,beagle,Beagle,4,dog,500,380,1.3158,RGB,trainval
+beagle_157,data/raw/oxford-iiit-pet/images/beagle_157.jpg,beagle,Beagle,4,dog,453,500,0.906,RGB,trainval
+beagle_160,data/raw/oxford-iiit-pet/images/beagle_160.jpg,beagle,Beagle,4,dog,500,375,1.3333,RGB,trainval
+beagle_165,data/raw/oxford-iiit-pet/images/beagle_165.jpg,beagle,Beagle,4,dog,500,375,1.3333,RGB,trainval
+beagle_181,data/raw/oxford-iiit-pet/images/beagle_181.jpg,beagle,Beagle,4,dog,500,334,1.497,RGB,trainval
+beagle_187,data/raw/oxford-iiit-pet/images/beagle_187.jpg,beagle,Beagle,4,dog,334,500,0.668,RGB,trainval
+beagle_189,data/raw/oxford-iiit-pet/images/beagle_189.jpg,beagle,Beagle,4,dog,345,500,0.69,RGB,trainval
+Bengal_101,data/raw/oxford-iiit-pet/images/Bengal_101.jpg,Bengal,Bengal,5,cat,500,455,1.0989,RGB,trainval
+Bengal_106,data/raw/oxford-iiit-pet/images/Bengal_106.jpg,Bengal,Bengal,5,cat,500,320,1.5625,RGB,trainval
+Bengal_107,data/raw/oxford-iiit-pet/images/Bengal_107.jpg,Bengal,Bengal,5,cat,500,335,1.4925,RGB,trainval
+Bengal_110,data/raw/oxford-iiit-pet/images/Bengal_110.jpg,Bengal,Bengal,5,cat,500,332,1.506,RGB,trainval
+Bengal_119,data/raw/oxford-iiit-pet/images/Bengal_119.jpg,Bengal,Bengal,5,cat,356,500,0.712,RGB,trainval
+Bengal_123,data/raw/oxford-iiit-pet/images/Bengal_123.jpg,Bengal,Bengal,5,cat,500,335,1.4925,RGB,trainval
+Bengal_126,data/raw/oxford-iiit-pet/images/Bengal_126.jpg,Bengal,Bengal,5,cat,500,374,1.3369,RGB,trainval
+Bengal_130,data/raw/oxford-iiit-pet/images/Bengal_130.jpg,Bengal,Bengal,5,cat,500,375,1.3333,RGB,trainval
+Bengal_131,data/raw/oxford-iiit-pet/images/Bengal_131.jpg,Bengal,Bengal,5,cat,300,202,1.4851,RGB,trainval
+Bengal_132,data/raw/oxford-iiit-pet/images/Bengal_132.jpg,Bengal,Bengal,5,cat,300,300,1.0,RGB,trainval
+Bengal_141,data/raw/oxford-iiit-pet/images/Bengal_141.jpg,Bengal,Bengal,5,cat,300,263,1.1407,RGB,trainval
+Bengal_152,data/raw/oxford-iiit-pet/images/Bengal_152.jpg,Bengal,Bengal,5,cat,300,225,1.3333,RGB,trainval
+Bengal_161,data/raw/oxford-iiit-pet/images/Bengal_161.jpg,Bengal,Bengal,5,cat,300,225,1.3333,RGB,trainval
+Bengal_167,data/raw/oxford-iiit-pet/images/Bengal_167.jpg,Bengal,Bengal,5,cat,300,225,1.3333,RGB,trainval
+Bengal_168,data/raw/oxford-iiit-pet/images/Bengal_168.jpg,Bengal,Bengal,5,cat,300,225,1.3333,RGB,trainval
+Bengal_173,data/raw/oxford-iiit-pet/images/Bengal_173.jpg,Bengal,Bengal,5,cat,300,182,1.6484,RGB,trainval
+Bengal_175,data/raw/oxford-iiit-pet/images/Bengal_175.jpg,Bengal,Bengal,5,cat,300,181,1.6575,RGB,trainval
+Bengal_179,data/raw/oxford-iiit-pet/images/Bengal_179.jpg,Bengal,Bengal,5,cat,300,225,1.3333,RGB,trainval
+Bengal_182,data/raw/oxford-iiit-pet/images/Bengal_182.jpg,Bengal,Bengal,5,cat,625,566,1.1042,RGB,trainval
+Bengal_187,data/raw/oxford-iiit-pet/images/Bengal_187.jpg,Bengal,Bengal,5,cat,387,258,1.5,RGB,trainval
+Birman_103,data/raw/oxford-iiit-pet/images/Birman_103.jpg,Birman,Birman,6,cat,500,335,1.4925,RGB,trainval
+Birman_111,data/raw/oxford-iiit-pet/images/Birman_111.jpg,Birman,Birman,6,cat,500,333,1.5015,RGB,trainval
+Birman_115,data/raw/oxford-iiit-pet/images/Birman_115.jpg,Birman,Birman,6,cat,500,358,1.3966,RGB,trainval
+Birman_117,data/raw/oxford-iiit-pet/images/Birman_117.jpg,Birman,Birman,6,cat,500,383,1.3055,RGB,trainval
+Birman_128,data/raw/oxford-iiit-pet/images/Birman_128.jpg,Birman,Birman,6,cat,500,375,1.3333,RGB,trainval
+Birman_132,data/raw/oxford-iiit-pet/images/Birman_132.jpg,Birman,Birman,6,cat,500,343,1.4577,RGB,trainval
+Birman_135,data/raw/oxford-iiit-pet/images/Birman_135.jpg,Birman,Birman,6,cat,375,500,0.75,RGB,trainval
+Birman_140,data/raw/oxford-iiit-pet/images/Birman_140.jpg,Birman,Birman,6,cat,500,333,1.5015,RGB,trainval
+Birman_149,data/raw/oxford-iiit-pet/images/Birman_149.jpg,Birman,Birman,6,cat,332,500,0.664,RGB,trainval
+Birman_152,data/raw/oxford-iiit-pet/images/Birman_152.jpg,Birman,Birman,6,cat,500,339,1.4749,RGB,trainval
+Birman_155,data/raw/oxford-iiit-pet/images/Birman_155.jpg,Birman,Birman,6,cat,500,333,1.5015,RGB,trainval
+Birman_160,data/raw/oxford-iiit-pet/images/Birman_160.jpg,Birman,Birman,6,cat,500,334,1.497,RGB,trainval
+Birman_163,data/raw/oxford-iiit-pet/images/Birman_163.jpg,Birman,Birman,6,cat,500,334,1.497,RGB,trainval
+Birman_164,data/raw/oxford-iiit-pet/images/Birman_164.jpg,Birman,Birman,6,cat,352,319,1.1034,RGB,trainval
+Birman_167,data/raw/oxford-iiit-pet/images/Birman_167.jpg,Birman,Birman,6,cat,500,375,1.3333,RGB,trainval
+Birman_17,data/raw/oxford-iiit-pet/images/Birman_17.jpg,Birman,Birman,6,cat,359,500,0.718,RGB,trainval
+Birman_178,data/raw/oxford-iiit-pet/images/Birman_178.jpg,Birman,Birman,6,cat,375,500,0.75,RGB,trainval
+Birman_180,data/raw/oxford-iiit-pet/images/Birman_180.jpg,Birman,Birman,6,cat,500,375,1.3333,RGB,trainval
+Birman_182,data/raw/oxford-iiit-pet/images/Birman_182.jpg,Birman,Birman,6,cat,500,333,1.5015,RGB,trainval
+Birman_187,data/raw/oxford-iiit-pet/images/Birman_187.jpg,Birman,Birman,6,cat,500,334,1.497,RGB,trainval
+Bombay_10,data/raw/oxford-iiit-pet/images/Bombay_10.jpg,Bombay,Bombay,7,cat,500,375,1.3333,RGB,trainval
+Bombay_100,data/raw/oxford-iiit-pet/images/Bombay_100.jpg,Bombay,Bombay,7,cat,300,284,1.0563,RGB,trainval
+Bombay_104,data/raw/oxford-iiit-pet/images/Bombay_104.jpg,Bombay,Bombay,7,cat,167,250,0.668,RGB,trainval
+Bombay_105,data/raw/oxford-iiit-pet/images/Bombay_105.jpg,Bombay,Bombay,7,cat,750,498,1.506,RGB,trainval
+Bombay_116,data/raw/oxford-iiit-pet/images/Bombay_116.jpg,Bombay,Bombay,7,cat,205,320,0.6406,RGB,trainval
+Bombay_119,data/raw/oxford-iiit-pet/images/Bombay_119.jpg,Bombay,Bombay,7,cat,375,500,0.75,RGB,trainval
+Bombay_125,data/raw/oxford-iiit-pet/images/Bombay_125.jpg,Bombay,Bombay,7,cat,448,300,1.4933,RGB,trainval
+Bombay_126,data/raw/oxford-iiit-pet/images/Bombay_126.jpg,Bombay,Bombay,7,cat,297,225,1.32,RGB,trainval
+Bombay_131,data/raw/oxford-iiit-pet/images/Bombay_131.jpg,Bombay,Bombay,7,cat,300,293,1.0239,RGB,trainval
+Bombay_148,data/raw/oxford-iiit-pet/images/Bombay_148.jpg,Bombay,Bombay,7,cat,500,375,1.3333,RGB,trainval
+Bombay_154,data/raw/oxford-iiit-pet/images/Bombay_154.jpg,Bombay,Bombay,7,cat,350,467,0.7495,RGB,trainval
+Bombay_158,data/raw/oxford-iiit-pet/images/Bombay_158.jpg,Bombay,Bombay,7,cat,500,479,1.0438,RGB,trainval
+Bombay_161,data/raw/oxford-iiit-pet/images/Bombay_161.jpg,Bombay,Bombay,7,cat,500,375,1.3333,RGB,trainval
+Bombay_163,data/raw/oxford-iiit-pet/images/Bombay_163.jpg,Bombay,Bombay,7,cat,415,500,0.83,RGB,trainval
+Bombay_175,data/raw/oxford-iiit-pet/images/Bombay_175.jpg,Bombay,Bombay,7,cat,1152,864,1.3333,RGB,trainval
+Bombay_183,data/raw/oxford-iiit-pet/images/Bombay_183.jpg,Bombay,Bombay,7,cat,500,333,1.5015,RGB,trainval
+Bombay_184,data/raw/oxford-iiit-pet/images/Bombay_184.jpg,Bombay,Bombay,7,cat,500,425,1.1765,RGB,trainval
+Bombay_19,data/raw/oxford-iiit-pet/images/Bombay_19.jpg,Bombay,Bombay,7,cat,420,315,1.3333,RGB,trainval
+Bombay_193,data/raw/oxford-iiit-pet/images/Bombay_193.jpg,Bombay,Bombay,7,cat,300,225,1.3333,RGB,trainval
+boxer_103,data/raw/oxford-iiit-pet/images/boxer_103.jpg,boxer,Boxer,8,dog,500,375,1.3333,RGB,trainval
+boxer_107,data/raw/oxford-iiit-pet/images/boxer_107.jpg,boxer,Boxer,8,dog,417,500,0.834,RGB,trainval
+boxer_114,data/raw/oxford-iiit-pet/images/boxer_114.jpg,boxer,Boxer,8,dog,354,500,0.708,RGB,trainval
+boxer_120,data/raw/oxford-iiit-pet/images/boxer_120.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_122,data/raw/oxford-iiit-pet/images/boxer_122.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_124,data/raw/oxford-iiit-pet/images/boxer_124.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_129,data/raw/oxford-iiit-pet/images/boxer_129.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_139,data/raw/oxford-iiit-pet/images/boxer_139.jpg,boxer,Boxer,8,dog,500,375,1.3333,RGB,trainval
+boxer_14,data/raw/oxford-iiit-pet/images/boxer_14.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_145,data/raw/oxford-iiit-pet/images/boxer_145.jpg,boxer,Boxer,8,dog,334,500,0.668,RGB,trainval
+boxer_146,data/raw/oxford-iiit-pet/images/boxer_146.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_150,data/raw/oxford-iiit-pet/images/boxer_150.jpg,boxer,Boxer,8,dog,500,375,1.3333,RGB,trainval
+boxer_155,data/raw/oxford-iiit-pet/images/boxer_155.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_160,data/raw/oxford-iiit-pet/images/boxer_160.jpg,boxer,Boxer,8,dog,394,491,0.8024,RGB,trainval
+boxer_168,data/raw/oxford-iiit-pet/images/boxer_168.jpg,boxer,Boxer,8,dog,500,334,1.497,RGB,trainval
+boxer_172,data/raw/oxford-iiit-pet/images/boxer_172.jpg,boxer,Boxer,8,dog,400,500,0.8,RGB,trainval
+boxer_179,data/raw/oxford-iiit-pet/images/boxer_179.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_18,data/raw/oxford-iiit-pet/images/boxer_18.jpg,boxer,Boxer,8,dog,500,333,1.5015,RGB,trainval
+boxer_182,data/raw/oxford-iiit-pet/images/boxer_182.jpg,boxer,Boxer,8,dog,500,435,1.1494,RGB,trainval
+boxer_186,data/raw/oxford-iiit-pet/images/boxer_186.jpg,boxer,Boxer,8,dog,500,281,1.7794,RGB,trainval
+British_Shorthair_103,data/raw/oxford-iiit-pet/images/British_Shorthair_103.jpg,British_Shorthair,British Shorthair,9,cat,500,333,1.5015,RGB,trainval
+British_Shorthair_105,data/raw/oxford-iiit-pet/images/British_Shorthair_105.jpg,British_Shorthair,British Shorthair,9,cat,500,333,1.5015,RGB,trainval
+British_Shorthair_119,data/raw/oxford-iiit-pet/images/British_Shorthair_119.jpg,British_Shorthair,British Shorthair,9,cat,500,375,1.3333,RGB,trainval
+British_Shorthair_120,data/raw/oxford-iiit-pet/images/British_Shorthair_120.jpg,British_Shorthair,British Shorthair,9,cat,500,375,1.3333,RGB,trainval
+British_Shorthair_122,data/raw/oxford-iiit-pet/images/British_Shorthair_122.jpg,British_Shorthair,British Shorthair,9,cat,500,346,1.4451,RGB,trainval
+British_Shorthair_124,data/raw/oxford-iiit-pet/images/British_Shorthair_124.jpg,British_Shorthair,British Shorthair,9,cat,500,375,1.3333,RGB,trainval
+British_Shorthair_133,data/raw/oxford-iiit-pet/images/British_Shorthair_133.jpg,British_Shorthair,British Shorthair,9,cat,500,335,1.4925,RGB,trainval
+British_Shorthair_15,data/raw/oxford-iiit-pet/images/British_Shorthair_15.jpg,British_Shorthair,British Shorthair,9,cat,600,434,1.3825,RGB,trainval
+British_Shorthair_159,data/raw/oxford-iiit-pet/images/British_Shorthair_159.jpg,British_Shorthair,British Shorthair,9,cat,500,333,1.5015,RGB,trainval
+British_Shorthair_16,data/raw/oxford-iiit-pet/images/British_Shorthair_16.jpg,British_Shorthair,British Shorthair,9,cat,375,500,0.75,RGB,trainval
+British_Shorthair_161,data/raw/oxford-iiit-pet/images/British_Shorthair_161.jpg,British_Shorthair,British Shorthair,9,cat,333,500,0.666,RGB,trainval
+British_Shorthair_162,data/raw/oxford-iiit-pet/images/British_Shorthair_162.jpg,British_Shorthair,British Shorthair,9,cat,500,335,1.4925,RGB,trainval
+British_Shorthair_165,data/raw/oxford-iiit-pet/images/British_Shorthair_165.jpg,British_Shorthair,British Shorthair,9,cat,500,332,1.506,RGB,trainval
+British_Shorthair_168,data/raw/oxford-iiit-pet/images/British_Shorthair_168.jpg,British_Shorthair,British Shorthair,9,cat,333,500,0.666,RGB,trainval
+British_Shorthair_176,data/raw/oxford-iiit-pet/images/British_Shorthair_176.jpg,British_Shorthair,British Shorthair,9,cat,500,375,1.3333,RGB,trainval
+British_Shorthair_180,data/raw/oxford-iiit-pet/images/British_Shorthair_180.jpg,British_Shorthair,British Shorthair,9,cat,333,500,0.666,RGB,trainval
+British_Shorthair_189,data/raw/oxford-iiit-pet/images/British_Shorthair_189.jpg,British_Shorthair,British Shorthair,9,cat,425,500,0.85,RGB,trainval
+British_Shorthair_195,data/raw/oxford-iiit-pet/images/British_Shorthair_195.jpg,British_Shorthair,British Shorthair,9,cat,500,375,1.3333,RGB,trainval
+British_Shorthair_200,data/raw/oxford-iiit-pet/images/British_Shorthair_200.jpg,British_Shorthair,British Shorthair,9,cat,500,332,1.506,RGB,trainval
+British_Shorthair_204,data/raw/oxford-iiit-pet/images/British_Shorthair_204.jpg,British_Shorthair,British Shorthair,9,cat,500,333,1.5015,RGB,trainval
+chihuahua_103,data/raw/oxford-iiit-pet/images/chihuahua_103.jpg,chihuahua,Chihuahua,10,dog,375,500,0.75,RGB,trainval
+chihuahua_104,data/raw/oxford-iiit-pet/images/chihuahua_104.jpg,chihuahua,Chihuahua,10,dog,300,200,1.5,RGB,trainval
+chihuahua_112,data/raw/oxford-iiit-pet/images/chihuahua_112.jpg,chihuahua,Chihuahua,10,dog,225,300,0.75,RGB,trainval
+chihuahua_116,data/raw/oxford-iiit-pet/images/chihuahua_116.jpg,chihuahua,Chihuahua,10,dog,219,300,0.73,RGB,trainval
+chihuahua_123,data/raw/oxford-iiit-pet/images/chihuahua_123.jpg,chihuahua,Chihuahua,10,dog,300,200,1.5,RGB,trainval
+chihuahua_127,data/raw/oxford-iiit-pet/images/chihuahua_127.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_129,data/raw/oxford-iiit-pet/images/chihuahua_129.jpg,chihuahua,Chihuahua,10,dog,273,300,0.91,RGB,trainval
+chihuahua_131,data/raw/oxford-iiit-pet/images/chihuahua_131.jpg,chihuahua,Chihuahua,10,dog,300,173,1.7341,RGB,trainval
+chihuahua_133,data/raw/oxford-iiit-pet/images/chihuahua_133.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_135,data/raw/oxford-iiit-pet/images/chihuahua_135.jpg,chihuahua,Chihuahua,10,dog,154,200,0.77,RGB,trainval
+chihuahua_136,data/raw/oxford-iiit-pet/images/chihuahua_136.jpg,chihuahua,Chihuahua,10,dog,200,182,1.0989,RGB,trainval
+chihuahua_138,data/raw/oxford-iiit-pet/images/chihuahua_138.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_146,data/raw/oxford-iiit-pet/images/chihuahua_146.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_154,data/raw/oxford-iiit-pet/images/chihuahua_154.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_156,data/raw/oxford-iiit-pet/images/chihuahua_156.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_165,data/raw/oxford-iiit-pet/images/chihuahua_165.jpg,chihuahua,Chihuahua,10,dog,300,224,1.3393,RGB,trainval
+chihuahua_170,data/raw/oxford-iiit-pet/images/chihuahua_170.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_175,data/raw/oxford-iiit-pet/images/chihuahua_175.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_177,data/raw/oxford-iiit-pet/images/chihuahua_177.jpg,chihuahua,Chihuahua,10,dog,300,225,1.3333,RGB,trainval
+chihuahua_190,data/raw/oxford-iiit-pet/images/chihuahua_190.jpg,chihuahua,Chihuahua,10,dog,300,199,1.5075,RGB,trainval
+Egyptian_Mau_10,data/raw/oxford-iiit-pet/images/Egyptian_Mau_10.jpg,Egyptian_Mau,Egyptian Mau,11,cat,600,715,0.8392,RGB,trainval
+Egyptian_Mau_100,data/raw/oxford-iiit-pet/images/Egyptian_Mau_100.jpg,Egyptian_Mau,Egyptian Mau,11,cat,300,163,1.8405,RGB,trainval
+Egyptian_Mau_104,data/raw/oxford-iiit-pet/images/Egyptian_Mau_104.jpg,Egyptian_Mau,Egyptian Mau,11,cat,191,188,1.016,RGB,trainval
+Egyptian_Mau_108,data/raw/oxford-iiit-pet/images/Egyptian_Mau_108.jpg,Egyptian_Mau,Egyptian Mau,11,cat,375,500,0.75,RGB,trainval
+Egyptian_Mau_119,data/raw/oxford-iiit-pet/images/Egyptian_Mau_119.jpg,Egyptian_Mau,Egyptian Mau,11,cat,190,168,1.131,RGB,trainval
+Egyptian_Mau_120,data/raw/oxford-iiit-pet/images/Egyptian_Mau_120.jpg,Egyptian_Mau,Egyptian Mau,11,cat,1024,768,1.3333,RGB,trainval
+Egyptian_Mau_126,data/raw/oxford-iiit-pet/images/Egyptian_Mau_126.jpg,Egyptian_Mau,Egyptian Mau,11,cat,321,383,0.8381,RGB,trainval
+Egyptian_Mau_128,data/raw/oxford-iiit-pet/images/Egyptian_Mau_128.jpg,Egyptian_Mau,Egyptian Mau,11,cat,225,300,0.75,RGB,trainval
+Egyptian_Mau_13,data/raw/oxford-iiit-pet/images/Egyptian_Mau_13.jpg,Egyptian_Mau,Egyptian Mau,11,cat,334,500,0.668,RGB,trainval
+Egyptian_Mau_133,data/raw/oxford-iiit-pet/images/Egyptian_Mau_133.jpg,Egyptian_Mau,Egyptian Mau,11,cat,400,300,1.3333,RGB,trainval
+Egyptian_Mau_134,data/raw/oxford-iiit-pet/images/Egyptian_Mau_134.jpg,Egyptian_Mau,Egyptian Mau,11,cat,400,420,0.9524,RGB,trainval
+Egyptian_Mau_140,data/raw/oxford-iiit-pet/images/Egyptian_Mau_140.jpg,Egyptian_Mau,Egyptian Mau,11,cat,500,375,1.3333,RGB,trainval
+Egyptian_Mau_146,data/raw/oxford-iiit-pet/images/Egyptian_Mau_146.jpg,Egyptian_Mau,Egyptian Mau,11,cat,512,576,0.8889,RGB,trainval
+Egyptian_Mau_150,data/raw/oxford-iiit-pet/images/Egyptian_Mau_150.jpg,Egyptian_Mau,Egyptian Mau,11,cat,240,180,1.3333,RGB,trainval
+Egyptian_Mau_153,data/raw/oxford-iiit-pet/images/Egyptian_Mau_153.jpg,Egyptian_Mau,Egyptian Mau,11,cat,332,317,1.0473,RGB,trainval
+Egyptian_Mau_156,data/raw/oxford-iiit-pet/images/Egyptian_Mau_156.jpg,Egyptian_Mau,Egyptian Mau,11,cat,400,265,1.5094,RGB,trainval
+Egyptian_Mau_170,data/raw/oxford-iiit-pet/images/Egyptian_Mau_170.jpg,Egyptian_Mau,Egyptian Mau,11,cat,450,373,1.2064,RGB,trainval
+Egyptian_Mau_174,data/raw/oxford-iiit-pet/images/Egyptian_Mau_174.jpg,Egyptian_Mau,Egyptian Mau,11,cat,525,700,0.75,RGB,trainval
+Egyptian_Mau_181,data/raw/oxford-iiit-pet/images/Egyptian_Mau_181.jpg,Egyptian_Mau,Egyptian Mau,11,cat,650,433,1.5012,RGB,trainval
+english_cocker_spaniel_100,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_100.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,375,1.3333,RGB,trainval
+english_cocker_spaniel_102,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_102.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,375,1.3333,RGB,trainval
+english_cocker_spaniel_103,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_103.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,381,1.3123,RGB,trainval
+english_cocker_spaniel_106,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_106.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,333,1.5015,RGB,trainval
+english_cocker_spaniel_107,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_107.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,380,1.3158,RGB,trainval
+english_cocker_spaniel_109,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_109.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,333,500,0.666,RGB,trainval
+english_cocker_spaniel_126,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_126.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,375,500,0.75,RGB,trainval
+english_cocker_spaniel_129,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_129.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,281,500,0.562,RGB,trainval
+english_cocker_spaniel_130,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_130.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,333,1.5015,RGB,trainval
+english_cocker_spaniel_14,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_14.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,333,1.5015,RGB,trainval
+english_cocker_spaniel_145,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_145.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,391,500,0.782,RGB,trainval
+english_cocker_spaniel_146,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_146.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,335,1.4925,RGB,trainval
+english_cocker_spaniel_157,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_157.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,485,1.0309,RGB,trainval
+english_cocker_spaniel_159,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_159.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,330,500,0.66,RGB,trainval
+english_cocker_spaniel_16,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_16.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,375,500,0.75,RGB,trainval
+english_cocker_spaniel_178,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_178.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,333,500,0.666,RGB,trainval
+english_cocker_spaniel_183,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_183.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,373,451,0.8271,RGB,trainval
+english_cocker_spaniel_185,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_185.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,375,1.3333,RGB,trainval
+english_cocker_spaniel_187,data/raw/oxford-iiit-pet/images/english_cocker_spaniel_187.jpg,english_cocker_spaniel,English Cocker Spaniel,12,dog,500,375,1.3333,RGB,trainval
+english_setter_105,data/raw/oxford-iiit-pet/images/english_setter_105.jpg,english_setter,English Setter,13,dog,375,500,0.75,RGB,trainval
+english_setter_115,data/raw/oxford-iiit-pet/images/english_setter_115.jpg,english_setter,English Setter,13,dog,500,333,1.5015,RGB,trainval
+english_setter_116,data/raw/oxford-iiit-pet/images/english_setter_116.jpg,english_setter,English Setter,13,dog,500,333,1.5015,RGB,trainval
+english_setter_122,data/raw/oxford-iiit-pet/images/english_setter_122.jpg,english_setter,English Setter,13,dog,500,333,1.5015,RGB,trainval
+english_setter_124,data/raw/oxford-iiit-pet/images/english_setter_124.jpg,english_setter,English Setter,13,dog,500,369,1.355,RGB,trainval
+english_setter_128,data/raw/oxford-iiit-pet/images/english_setter_128.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+english_setter_130,data/raw/oxford-iiit-pet/images/english_setter_130.jpg,english_setter,English Setter,13,dog,375,500,0.75,RGB,trainval
+english_setter_133,data/raw/oxford-iiit-pet/images/english_setter_133.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+english_setter_134,data/raw/oxford-iiit-pet/images/english_setter_134.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+english_setter_137,data/raw/oxford-iiit-pet/images/english_setter_137.jpg,english_setter,English Setter,13,dog,375,500,0.75,RGB,trainval
+english_setter_138,data/raw/oxford-iiit-pet/images/english_setter_138.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+english_setter_151,data/raw/oxford-iiit-pet/images/english_setter_151.jpg,english_setter,English Setter,13,dog,334,500,0.668,RGB,trainval
+english_setter_163,data/raw/oxford-iiit-pet/images/english_setter_163.jpg,english_setter,English Setter,13,dog,375,500,0.75,RGB,trainval
+english_setter_168,data/raw/oxford-iiit-pet/images/english_setter_168.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+english_setter_169,data/raw/oxford-iiit-pet/images/english_setter_169.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+english_setter_177,data/raw/oxford-iiit-pet/images/english_setter_177.jpg,english_setter,English Setter,13,dog,500,479,1.0438,RGB,trainval
+english_setter_179,data/raw/oxford-iiit-pet/images/english_setter_179.jpg,english_setter,English Setter,13,dog,334,500,0.668,RGB,trainval
+english_setter_185,data/raw/oxford-iiit-pet/images/english_setter_185.jpg,english_setter,English Setter,13,dog,500,333,1.5015,RGB,trainval
+english_setter_189,data/raw/oxford-iiit-pet/images/english_setter_189.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+english_setter_190,data/raw/oxford-iiit-pet/images/english_setter_190.jpg,english_setter,English Setter,13,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_109,data/raw/oxford-iiit-pet/images/german_shorthaired_109.jpg,german_shorthaired,German Shorthaired,14,dog,500,335,1.4925,RGB,trainval
+german_shorthaired_110,data/raw/oxford-iiit-pet/images/german_shorthaired_110.jpg,german_shorthaired,German Shorthaired,14,dog,363,500,0.726,RGB,trainval
+german_shorthaired_113,data/raw/oxford-iiit-pet/images/german_shorthaired_113.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_114,data/raw/oxford-iiit-pet/images/german_shorthaired_114.jpg,german_shorthaired,German Shorthaired,14,dog,500,264,1.8939,RGB,trainval
+german_shorthaired_119,data/raw/oxford-iiit-pet/images/german_shorthaired_119.jpg,german_shorthaired,German Shorthaired,14,dog,500,500,1.0,RGB,trainval
+german_shorthaired_122,data/raw/oxford-iiit-pet/images/german_shorthaired_122.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_123,data/raw/oxford-iiit-pet/images/german_shorthaired_123.jpg,german_shorthaired,German Shorthaired,14,dog,375,500,0.75,RGB,trainval
+german_shorthaired_129,data/raw/oxford-iiit-pet/images/german_shorthaired_129.jpg,german_shorthaired,German Shorthaired,14,dog,332,500,0.664,RGB,trainval
+german_shorthaired_142,data/raw/oxford-iiit-pet/images/german_shorthaired_142.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_153,data/raw/oxford-iiit-pet/images/german_shorthaired_153.jpg,german_shorthaired,German Shorthaired,14,dog,333,500,0.666,RGB,trainval
+german_shorthaired_163,data/raw/oxford-iiit-pet/images/german_shorthaired_163.jpg,german_shorthaired,German Shorthaired,14,dog,333,500,0.666,RGB,trainval
+german_shorthaired_164,data/raw/oxford-iiit-pet/images/german_shorthaired_164.jpg,german_shorthaired,German Shorthaired,14,dog,499,500,0.998,RGB,trainval
+german_shorthaired_165,data/raw/oxford-iiit-pet/images/german_shorthaired_165.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_172,data/raw/oxford-iiit-pet/images/german_shorthaired_172.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_173,data/raw/oxford-iiit-pet/images/german_shorthaired_173.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_174,data/raw/oxford-iiit-pet/images/german_shorthaired_174.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_179,data/raw/oxford-iiit-pet/images/german_shorthaired_179.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+german_shorthaired_180,data/raw/oxford-iiit-pet/images/german_shorthaired_180.jpg,german_shorthaired,German Shorthaired,14,dog,375,500,0.75,RGB,trainval
+german_shorthaired_186,data/raw/oxford-iiit-pet/images/german_shorthaired_186.jpg,german_shorthaired,German Shorthaired,14,dog,375,500,0.75,RGB,trainval
+german_shorthaired_188,data/raw/oxford-iiit-pet/images/german_shorthaired_188.jpg,german_shorthaired,German Shorthaired,14,dog,500,375,1.3333,RGB,trainval
+great_pyrenees_10,data/raw/oxford-iiit-pet/images/great_pyrenees_10.jpg,great_pyrenees,Great Pyrenees,15,dog,415,480,0.8646,RGB,trainval
+great_pyrenees_110,data/raw/oxford-iiit-pet/images/great_pyrenees_110.jpg,great_pyrenees,Great Pyrenees,15,dog,480,360,1.3333,RGB,trainval
+great_pyrenees_113,data/raw/oxford-iiit-pet/images/great_pyrenees_113.jpg,great_pyrenees,Great Pyrenees,15,dog,500,375,1.3333,RGB,trainval
+great_pyrenees_122,data/raw/oxford-iiit-pet/images/great_pyrenees_122.jpg,great_pyrenees,Great Pyrenees,15,dog,330,500,0.66,RGB,trainval
+great_pyrenees_133,data/raw/oxford-iiit-pet/images/great_pyrenees_133.jpg,great_pyrenees,Great Pyrenees,15,dog,500,333,1.5015,RGB,trainval
+great_pyrenees_135,data/raw/oxford-iiit-pet/images/great_pyrenees_135.jpg,great_pyrenees,Great Pyrenees,15,dog,420,315,1.3333,RGB,trainval
+great_pyrenees_139,data/raw/oxford-iiit-pet/images/great_pyrenees_139.jpg,great_pyrenees,Great Pyrenees,15,dog,500,414,1.2077,RGB,trainval
+great_pyrenees_141,data/raw/oxford-iiit-pet/images/great_pyrenees_141.jpg,great_pyrenees,Great Pyrenees,15,dog,333,500,0.666,RGB,trainval
+great_pyrenees_144,data/raw/oxford-iiit-pet/images/great_pyrenees_144.jpg,great_pyrenees,Great Pyrenees,15,dog,500,333,1.5015,RGB,trainval
+great_pyrenees_150,data/raw/oxford-iiit-pet/images/great_pyrenees_150.jpg,great_pyrenees,Great Pyrenees,15,dog,333,500,0.666,RGB,trainval
+great_pyrenees_153,data/raw/oxford-iiit-pet/images/great_pyrenees_153.jpg,great_pyrenees,Great Pyrenees,15,dog,500,413,1.2107,RGB,trainval
+great_pyrenees_155,data/raw/oxford-iiit-pet/images/great_pyrenees_155.jpg,great_pyrenees,Great Pyrenees,15,dog,500,333,1.5015,RGB,trainval
+great_pyrenees_156,data/raw/oxford-iiit-pet/images/great_pyrenees_156.jpg,great_pyrenees,Great Pyrenees,15,dog,375,500,0.75,RGB,trainval
+great_pyrenees_157,data/raw/oxford-iiit-pet/images/great_pyrenees_157.jpg,great_pyrenees,Great Pyrenees,15,dog,500,412,1.2136,RGB,trainval
+great_pyrenees_16,data/raw/oxford-iiit-pet/images/great_pyrenees_16.jpg,great_pyrenees,Great Pyrenees,15,dog,480,368,1.3043,RGB,trainval
+great_pyrenees_161,data/raw/oxford-iiit-pet/images/great_pyrenees_161.jpg,great_pyrenees,Great Pyrenees,15,dog,500,381,1.3123,RGB,trainval
+great_pyrenees_163,data/raw/oxford-iiit-pet/images/great_pyrenees_163.jpg,great_pyrenees,Great Pyrenees,15,dog,500,357,1.4006,RGB,trainval
+great_pyrenees_164,data/raw/oxford-iiit-pet/images/great_pyrenees_164.jpg,great_pyrenees,Great Pyrenees,15,dog,375,500,0.75,RGB,trainval
+great_pyrenees_166,data/raw/oxford-iiit-pet/images/great_pyrenees_166.jpg,great_pyrenees,Great Pyrenees,15,dog,500,404,1.2376,RGB,trainval
+great_pyrenees_17,data/raw/oxford-iiit-pet/images/great_pyrenees_17.jpg,great_pyrenees,Great Pyrenees,15,dog,500,333,1.5015,RGB,trainval
+havanese_105,data/raw/oxford-iiit-pet/images/havanese_105.jpg,havanese,Havanese,16,dog,375,500,0.75,RGB,trainval
+havanese_111,data/raw/oxford-iiit-pet/images/havanese_111.jpg,havanese,Havanese,16,dog,375,500,0.75,RGB,trainval
+havanese_117,data/raw/oxford-iiit-pet/images/havanese_117.jpg,havanese,Havanese,16,dog,500,367,1.3624,RGB,trainval
+havanese_12,data/raw/oxford-iiit-pet/images/havanese_12.jpg,havanese,Havanese,16,dog,357,500,0.714,RGB,trainval
+havanese_136,data/raw/oxford-iiit-pet/images/havanese_136.jpg,havanese,Havanese,16,dog,500,375,1.3333,RGB,trainval
+havanese_137,data/raw/oxford-iiit-pet/images/havanese_137.jpg,havanese,Havanese,16,dog,500,333,1.5015,RGB,trainval
+havanese_138,data/raw/oxford-iiit-pet/images/havanese_138.jpg,havanese,Havanese,16,dog,500,339,1.4749,RGB,trainval
+havanese_140,data/raw/oxford-iiit-pet/images/havanese_140.jpg,havanese,Havanese,16,dog,500,362,1.3812,RGB,trainval
+havanese_143,data/raw/oxford-iiit-pet/images/havanese_143.jpg,havanese,Havanese,16,dog,500,333,1.5015,RGB,trainval
+havanese_148,data/raw/oxford-iiit-pet/images/havanese_148.jpg,havanese,Havanese,16,dog,500,375,1.3333,RGB,trainval
+havanese_153,data/raw/oxford-iiit-pet/images/havanese_153.jpg,havanese,Havanese,16,dog,500,375,1.3333,RGB,trainval
+havanese_157,data/raw/oxford-iiit-pet/images/havanese_157.jpg,havanese,Havanese,16,dog,500,375,1.3333,RGB,trainval
+havanese_16,data/raw/oxford-iiit-pet/images/havanese_16.jpg,havanese,Havanese,16,dog,500,333,1.5015,RGB,trainval
+havanese_17,data/raw/oxford-iiit-pet/images/havanese_17.jpg,havanese,Havanese,16,dog,500,333,1.5015,RGB,trainval
+havanese_172,data/raw/oxford-iiit-pet/images/havanese_172.jpg,havanese,Havanese,16,dog,375,500,0.75,RGB,trainval
+havanese_18,data/raw/oxford-iiit-pet/images/havanese_18.jpg,havanese,Havanese,16,dog,364,500,0.728,RGB,trainval
+havanese_180,data/raw/oxford-iiit-pet/images/havanese_180.jpg,havanese,Havanese,16,dog,500,349,1.4327,RGB,trainval
+havanese_182,data/raw/oxford-iiit-pet/images/havanese_182.jpg,havanese,Havanese,16,dog,500,480,1.0417,RGB,trainval
+havanese_189,data/raw/oxford-iiit-pet/images/havanese_189.jpg,havanese,Havanese,16,dog,500,333,1.5015,RGB,trainval
+havanese_190,data/raw/oxford-iiit-pet/images/havanese_190.jpg,havanese,Havanese,16,dog,500,375,1.3333,RGB,trainval
+japanese_chin_101,data/raw/oxford-iiit-pet/images/japanese_chin_101.jpg,japanese_chin,Japanese Chin,17,dog,338,500,0.676,RGB,trainval
+japanese_chin_103,data/raw/oxford-iiit-pet/images/japanese_chin_103.jpg,japanese_chin,Japanese Chin,17,dog,500,390,1.2821,RGB,trainval
+japanese_chin_11,data/raw/oxford-iiit-pet/images/japanese_chin_11.jpg,japanese_chin,Japanese Chin,17,dog,357,500,0.714,RGB,trainval
+japanese_chin_111,data/raw/oxford-iiit-pet/images/japanese_chin_111.jpg,japanese_chin,Japanese Chin,17,dog,500,332,1.506,RGB,trainval
+japanese_chin_113,data/raw/oxford-iiit-pet/images/japanese_chin_113.jpg,japanese_chin,Japanese Chin,17,dog,255,225,1.1333,RGB,trainval
+japanese_chin_124,data/raw/oxford-iiit-pet/images/japanese_chin_124.jpg,japanese_chin,Japanese Chin,17,dog,500,375,1.3333,RGB,trainval
+japanese_chin_126,data/raw/oxford-iiit-pet/images/japanese_chin_126.jpg,japanese_chin,Japanese Chin,17,dog,500,358,1.3966,RGB,trainval
+japanese_chin_129,data/raw/oxford-iiit-pet/images/japanese_chin_129.jpg,japanese_chin,Japanese Chin,17,dog,500,375,1.3333,RGB,trainval
+japanese_chin_135,data/raw/oxford-iiit-pet/images/japanese_chin_135.jpg,japanese_chin,Japanese Chin,17,dog,500,334,1.497,RGB,trainval
+japanese_chin_141,data/raw/oxford-iiit-pet/images/japanese_chin_141.jpg,japanese_chin,Japanese Chin,17,dog,500,334,1.497,RGB,trainval
+japanese_chin_142,data/raw/oxford-iiit-pet/images/japanese_chin_142.jpg,japanese_chin,Japanese Chin,17,dog,500,410,1.2195,RGB,trainval
+japanese_chin_168,data/raw/oxford-iiit-pet/images/japanese_chin_168.jpg,japanese_chin,Japanese Chin,17,dog,334,500,0.668,RGB,trainval
+japanese_chin_170,data/raw/oxford-iiit-pet/images/japanese_chin_170.jpg,japanese_chin,Japanese Chin,17,dog,500,333,1.5015,RGB,trainval
+japanese_chin_173,data/raw/oxford-iiit-pet/images/japanese_chin_173.jpg,japanese_chin,Japanese Chin,17,dog,500,375,1.3333,RGB,trainval
+japanese_chin_176,data/raw/oxford-iiit-pet/images/japanese_chin_176.jpg,japanese_chin,Japanese Chin,17,dog,375,500,0.75,RGB,trainval
+japanese_chin_180,data/raw/oxford-iiit-pet/images/japanese_chin_180.jpg,japanese_chin,Japanese Chin,17,dog,500,375,1.3333,RGB,trainval
+japanese_chin_182,data/raw/oxford-iiit-pet/images/japanese_chin_182.jpg,japanese_chin,Japanese Chin,17,dog,500,375,1.3333,RGB,trainval
+japanese_chin_188,data/raw/oxford-iiit-pet/images/japanese_chin_188.jpg,japanese_chin,Japanese Chin,17,dog,500,375,1.3333,RGB,trainval
+japanese_chin_189,data/raw/oxford-iiit-pet/images/japanese_chin_189.jpg,japanese_chin,Japanese Chin,17,dog,500,334,1.497,RGB,trainval
+japanese_chin_190,data/raw/oxford-iiit-pet/images/japanese_chin_190.jpg,japanese_chin,Japanese Chin,17,dog,333,500,0.666,RGB,trainval
+keeshond_101,data/raw/oxford-iiit-pet/images/keeshond_101.jpg,keeshond,Keeshond,18,dog,375,500,0.75,RGB,trainval
+keeshond_118,data/raw/oxford-iiit-pet/images/keeshond_118.jpg,keeshond,Keeshond,18,dog,500,333,1.5015,RGB,trainval
+keeshond_12,data/raw/oxford-iiit-pet/images/keeshond_12.jpg,keeshond,Keeshond,18,dog,333,500,0.666,RGB,trainval
+keeshond_123,data/raw/oxford-iiit-pet/images/keeshond_123.jpg,keeshond,Keeshond,18,dog,500,333,1.5015,RGB,trainval
+keeshond_127,data/raw/oxford-iiit-pet/images/keeshond_127.jpg,keeshond,Keeshond,18,dog,500,333,1.5015,RGB,trainval
+keeshond_129,data/raw/oxford-iiit-pet/images/keeshond_129.jpg,keeshond,Keeshond,18,dog,500,375,1.3333,RGB,trainval
+keeshond_136,data/raw/oxford-iiit-pet/images/keeshond_136.jpg,keeshond,Keeshond,18,dog,500,423,1.182,RGB,trainval
+keeshond_141,data/raw/oxford-iiit-pet/images/keeshond_141.jpg,keeshond,Keeshond,18,dog,500,375,1.3333,RGB,trainval
+keeshond_149,data/raw/oxford-iiit-pet/images/keeshond_149.jpg,keeshond,Keeshond,18,dog,500,464,1.0776,RGB,trainval
+keeshond_16,data/raw/oxford-iiit-pet/images/keeshond_16.jpg,keeshond,Keeshond,18,dog,500,375,1.3333,RGB,trainval
+keeshond_167,data/raw/oxford-iiit-pet/images/keeshond_167.jpg,keeshond,Keeshond,18,dog,500,401,1.2469,RGB,trainval
+keeshond_169,data/raw/oxford-iiit-pet/images/keeshond_169.jpg,keeshond,Keeshond,18,dog,500,375,1.3333,RGB,trainval
+keeshond_171,data/raw/oxford-iiit-pet/images/keeshond_171.jpg,keeshond,Keeshond,18,dog,500,375,1.3333,RGB,trainval
+keeshond_172,data/raw/oxford-iiit-pet/images/keeshond_172.jpg,keeshond,Keeshond,18,dog,500,333,1.5015,RGB,trainval
+keeshond_177,data/raw/oxford-iiit-pet/images/keeshond_177.jpg,keeshond,Keeshond,18,dog,375,500,0.75,RGB,trainval
+keeshond_178,data/raw/oxford-iiit-pet/images/keeshond_178.jpg,keeshond,Keeshond,18,dog,500,400,1.25,RGB,trainval
+keeshond_182,data/raw/oxford-iiit-pet/images/keeshond_182.jpg,keeshond,Keeshond,18,dog,500,500,1.0,RGB,trainval
+keeshond_183,data/raw/oxford-iiit-pet/images/keeshond_183.jpg,keeshond,Keeshond,18,dog,375,500,0.75,RGB,trainval
+keeshond_185,data/raw/oxford-iiit-pet/images/keeshond_185.jpg,keeshond,Keeshond,18,dog,459,440,1.0432,RGB,trainval
+keeshond_189,data/raw/oxford-iiit-pet/images/keeshond_189.jpg,keeshond,Keeshond,18,dog,500,375,1.3333,RGB,trainval
+leonberger_102,data/raw/oxford-iiit-pet/images/leonberger_102.jpg,leonberger,Leonberger,19,dog,370,500,0.74,RGB,trainval
+leonberger_105,data/raw/oxford-iiit-pet/images/leonberger_105.jpg,leonberger,Leonberger,19,dog,333,500,0.666,RGB,trainval
+leonberger_107,data/raw/oxford-iiit-pet/images/leonberger_107.jpg,leonberger,Leonberger,19,dog,333,500,0.666,RGB,trainval
+leonberger_110,data/raw/oxford-iiit-pet/images/leonberger_110.jpg,leonberger,Leonberger,19,dog,500,333,1.5015,RGB,trainval
+leonberger_113,data/raw/oxford-iiit-pet/images/leonberger_113.jpg,leonberger,Leonberger,19,dog,500,375,1.3333,RGB,trainval
+leonberger_116,data/raw/oxford-iiit-pet/images/leonberger_116.jpg,leonberger,Leonberger,19,dog,489,500,0.978,RGB,trainval
+leonberger_119,data/raw/oxford-iiit-pet/images/leonberger_119.jpg,leonberger,Leonberger,19,dog,500,332,1.506,RGB,trainval
+leonberger_123,data/raw/oxford-iiit-pet/images/leonberger_123.jpg,leonberger,Leonberger,19,dog,500,403,1.2407,RGB,trainval
+leonberger_130,data/raw/oxford-iiit-pet/images/leonberger_130.jpg,leonberger,Leonberger,19,dog,500,333,1.5015,RGB,trainval
+leonberger_132,data/raw/oxford-iiit-pet/images/leonberger_132.jpg,leonberger,Leonberger,19,dog,500,333,1.5015,RGB,trainval
+leonberger_135,data/raw/oxford-iiit-pet/images/leonberger_135.jpg,leonberger,Leonberger,19,dog,500,393,1.2723,RGB,trainval
+leonberger_136,data/raw/oxford-iiit-pet/images/leonberger_136.jpg,leonberger,Leonberger,19,dog,500,423,1.182,RGB,trainval
+leonberger_138,data/raw/oxford-iiit-pet/images/leonberger_138.jpg,leonberger,Leonberger,19,dog,500,333,1.5015,RGB,trainval
+leonberger_146,data/raw/oxford-iiit-pet/images/leonberger_146.jpg,leonberger,Leonberger,19,dog,500,333,1.5015,RGB,trainval
+leonberger_15,data/raw/oxford-iiit-pet/images/leonberger_15.jpg,leonberger,Leonberger,19,dog,500,414,1.2077,RGB,trainval
+leonberger_152,data/raw/oxford-iiit-pet/images/leonberger_152.jpg,leonberger,Leonberger,19,dog,388,500,0.776,RGB,trainval
+leonberger_171,data/raw/oxford-iiit-pet/images/leonberger_171.jpg,leonberger,Leonberger,19,dog,500,349,1.4327,RGB,trainval
+leonberger_182,data/raw/oxford-iiit-pet/images/leonberger_182.jpg,leonberger,Leonberger,19,dog,500,476,1.0504,RGB,trainval
+leonberger_187,data/raw/oxford-iiit-pet/images/leonberger_187.jpg,leonberger,Leonberger,19,dog,396,500,0.792,RGB,trainval
+leonberger_189,data/raw/oxford-iiit-pet/images/leonberger_189.jpg,leonberger,Leonberger,19,dog,500,334,1.497,RGB,trainval
+Maine_Coon_100,data/raw/oxford-iiit-pet/images/Maine_Coon_100.jpg,Maine_Coon,Maine Coon,20,cat,500,357,1.4006,RGB,trainval
+Maine_Coon_107,data/raw/oxford-iiit-pet/images/Maine_Coon_107.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_127,data/raw/oxford-iiit-pet/images/Maine_Coon_127.jpg,Maine_Coon,Maine Coon,20,cat,500,334,1.497,RGB,trainval
+Maine_Coon_134,data/raw/oxford-iiit-pet/images/Maine_Coon_134.jpg,Maine_Coon,Maine Coon,20,cat,333,500,0.666,RGB,trainval
+Maine_Coon_142,data/raw/oxford-iiit-pet/images/Maine_Coon_142.jpg,Maine_Coon,Maine Coon,20,cat,500,375,1.3333,RGB,trainval
+Maine_Coon_143,data/raw/oxford-iiit-pet/images/Maine_Coon_143.jpg,Maine_Coon,Maine Coon,20,cat,332,500,0.664,RGB,trainval
+Maine_Coon_147,data/raw/oxford-iiit-pet/images/Maine_Coon_147.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_148,data/raw/oxford-iiit-pet/images/Maine_Coon_148.jpg,Maine_Coon,Maine Coon,20,cat,500,375,1.3333,RGB,trainval
+Maine_Coon_149,data/raw/oxford-iiit-pet/images/Maine_Coon_149.jpg,Maine_Coon,Maine Coon,20,cat,333,500,0.666,RGB,trainval
+Maine_Coon_153,data/raw/oxford-iiit-pet/images/Maine_Coon_153.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_155,data/raw/oxford-iiit-pet/images/Maine_Coon_155.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_160,data/raw/oxford-iiit-pet/images/Maine_Coon_160.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_161,data/raw/oxford-iiit-pet/images/Maine_Coon_161.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_192,data/raw/oxford-iiit-pet/images/Maine_Coon_192.jpg,Maine_Coon,Maine Coon,20,cat,500,229,2.1834,RGB,trainval
+Maine_Coon_195,data/raw/oxford-iiit-pet/images/Maine_Coon_195.jpg,Maine_Coon,Maine Coon,20,cat,500,388,1.2887,RGB,trainval
+Maine_Coon_196,data/raw/oxford-iiit-pet/images/Maine_Coon_196.jpg,Maine_Coon,Maine Coon,20,cat,324,500,0.648,RGB,trainval
+Maine_Coon_206,data/raw/oxford-iiit-pet/images/Maine_Coon_206.jpg,Maine_Coon,Maine Coon,20,cat,387,500,0.774,RGB,trainval
+Maine_Coon_207,data/raw/oxford-iiit-pet/images/Maine_Coon_207.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_210,data/raw/oxford-iiit-pet/images/Maine_Coon_210.jpg,Maine_Coon,Maine Coon,20,cat,500,333,1.5015,RGB,trainval
+Maine_Coon_219,data/raw/oxford-iiit-pet/images/Maine_Coon_219.jpg,Maine_Coon,Maine Coon,20,cat,300,236,1.2712,RGB,trainval
+miniature_pinscher_104,data/raw/oxford-iiit-pet/images/miniature_pinscher_104.jpg,miniature_pinscher,Miniature Pinscher,21,dog,500,333,1.5015,RGB,trainval
+miniature_pinscher_110,data/raw/oxford-iiit-pet/images/miniature_pinscher_110.jpg,miniature_pinscher,Miniature Pinscher,21,dog,500,333,1.5015,RGB,trainval
+miniature_pinscher_113,data/raw/oxford-iiit-pet/images/miniature_pinscher_113.jpg,miniature_pinscher,Miniature Pinscher,21,dog,200,150,1.3333,RGB,trainval
+miniature_pinscher_122,data/raw/oxford-iiit-pet/images/miniature_pinscher_122.jpg,miniature_pinscher,Miniature Pinscher,21,dog,300,262,1.145,RGB,trainval
+miniature_pinscher_123,data/raw/oxford-iiit-pet/images/miniature_pinscher_123.jpg,miniature_pinscher,Miniature Pinscher,21,dog,225,300,0.75,RGB,trainval
+miniature_pinscher_125,data/raw/oxford-iiit-pet/images/miniature_pinscher_125.jpg,miniature_pinscher,Miniature Pinscher,21,dog,300,225,1.3333,RGB,trainval
+miniature_pinscher_13,data/raw/oxford-iiit-pet/images/miniature_pinscher_13.jpg,miniature_pinscher,Miniature Pinscher,21,dog,375,500,0.75,RGB,trainval
+miniature_pinscher_133,data/raw/oxford-iiit-pet/images/miniature_pinscher_133.jpg,miniature_pinscher,Miniature Pinscher,21,dog,300,225,1.3333,RGB,trainval
+miniature_pinscher_139,data/raw/oxford-iiit-pet/images/miniature_pinscher_139.jpg,miniature_pinscher,Miniature Pinscher,21,dog,150,200,0.75,RGB,trainval
+miniature_pinscher_143,data/raw/oxford-iiit-pet/images/miniature_pinscher_143.jpg,miniature_pinscher,Miniature Pinscher,21,dog,300,230,1.3043,RGB,trainval
+miniature_pinscher_15,data/raw/oxford-iiit-pet/images/miniature_pinscher_15.jpg,miniature_pinscher,Miniature Pinscher,21,dog,500,375,1.3333,RGB,trainval
+miniature_pinscher_163,data/raw/oxford-iiit-pet/images/miniature_pinscher_163.jpg,miniature_pinscher,Miniature Pinscher,21,dog,300,240,1.25,RGB,trainval
+miniature_pinscher_165,data/raw/oxford-iiit-pet/images/miniature_pinscher_165.jpg,miniature_pinscher,Miniature Pinscher,21,dog,300,225,1.3333,RGB,trainval
+miniature_pinscher_17,data/raw/oxford-iiit-pet/images/miniature_pinscher_17.jpg,miniature_pinscher,Miniature Pinscher,21,dog,333,500,0.666,RGB,trainval
+miniature_pinscher_171,data/raw/oxford-iiit-pet/images/miniature_pinscher_171.jpg,miniature_pinscher,Miniature Pinscher,21,dog,254,300,0.8467,RGB,trainval
+miniature_pinscher_177,data/raw/oxford-iiit-pet/images/miniature_pinscher_177.jpg,miniature_pinscher,Miniature Pinscher,21,dog,184,300,0.6133,RGB,trainval
+miniature_pinscher_18,data/raw/oxford-iiit-pet/images/miniature_pinscher_18.jpg,miniature_pinscher,Miniature Pinscher,21,dog,294,500,0.588,RGB,trainval
+miniature_pinscher_184,data/raw/oxford-iiit-pet/images/miniature_pinscher_184.jpg,miniature_pinscher,Miniature Pinscher,21,dog,300,225,1.3333,RGB,trainval
+miniature_pinscher_186,data/raw/oxford-iiit-pet/images/miniature_pinscher_186.jpg,miniature_pinscher,Miniature Pinscher,21,dog,211,300,0.7033,RGB,trainval
+miniature_pinscher_188,data/raw/oxford-iiit-pet/images/miniature_pinscher_188.jpg,miniature_pinscher,Miniature Pinscher,21,dog,225,300,0.75,RGB,trainval
+newfoundland_10,data/raw/oxford-iiit-pet/images/newfoundland_10.jpg,newfoundland,Newfoundland,22,dog,335,500,0.67,RGB,trainval
+newfoundland_11,data/raw/oxford-iiit-pet/images/newfoundland_11.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_113,data/raw/oxford-iiit-pet/images/newfoundland_113.jpg,newfoundland,Newfoundland,22,dog,372,500,0.744,RGB,trainval
+newfoundland_116,data/raw/oxford-iiit-pet/images/newfoundland_116.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_117,data/raw/oxford-iiit-pet/images/newfoundland_117.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_119,data/raw/oxford-iiit-pet/images/newfoundland_119.jpg,newfoundland,Newfoundland,22,dog,375,500,0.75,RGB,trainval
+newfoundland_12,data/raw/oxford-iiit-pet/images/newfoundland_12.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_129,data/raw/oxford-iiit-pet/images/newfoundland_129.jpg,newfoundland,Newfoundland,22,dog,500,500,1.0,RGB,trainval
+newfoundland_131,data/raw/oxford-iiit-pet/images/newfoundland_131.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_132,data/raw/oxford-iiit-pet/images/newfoundland_132.jpg,newfoundland,Newfoundland,22,dog,375,500,0.75,RGB,trainval
+newfoundland_133,data/raw/oxford-iiit-pet/images/newfoundland_133.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_14,data/raw/oxford-iiit-pet/images/newfoundland_14.jpg,newfoundland,Newfoundland,22,dog,500,379,1.3193,RGB,trainval
+newfoundland_142,data/raw/oxford-iiit-pet/images/newfoundland_142.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_143,data/raw/oxford-iiit-pet/images/newfoundland_143.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_144,data/raw/oxford-iiit-pet/images/newfoundland_144.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_166,data/raw/oxford-iiit-pet/images/newfoundland_166.jpg,newfoundland,Newfoundland,22,dog,500,333,1.5015,RGB,trainval
+newfoundland_168,data/raw/oxford-iiit-pet/images/newfoundland_168.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_170,data/raw/oxford-iiit-pet/images/newfoundland_170.jpg,newfoundland,Newfoundland,22,dog,500,375,1.3333,RGB,trainval
+newfoundland_177,data/raw/oxford-iiit-pet/images/newfoundland_177.jpg,newfoundland,Newfoundland,22,dog,333,500,0.666,RGB,trainval
+Persian_102,data/raw/oxford-iiit-pet/images/Persian_102.jpg,Persian,Persian,23,cat,376,500,0.752,RGB,trainval
+Persian_104,data/raw/oxford-iiit-pet/images/Persian_104.jpg,Persian,Persian,23,cat,500,332,1.506,RGB,trainval
+Persian_107,data/raw/oxford-iiit-pet/images/Persian_107.jpg,Persian,Persian,23,cat,500,402,1.2438,RGB,trainval
+Persian_112,data/raw/oxford-iiit-pet/images/Persian_112.jpg,Persian,Persian,23,cat,433,400,1.0825,RGB,trainval
+Persian_117,data/raw/oxford-iiit-pet/images/Persian_117.jpg,Persian,Persian,23,cat,500,375,1.3333,RGB,trainval
+Persian_118,data/raw/oxford-iiit-pet/images/Persian_118.jpg,Persian,Persian,23,cat,500,456,1.0965,RGB,trainval
+Persian_122,data/raw/oxford-iiit-pet/images/Persian_122.jpg,Persian,Persian,23,cat,320,480,0.6667,RGB,trainval
+Persian_123,data/raw/oxford-iiit-pet/images/Persian_123.jpg,Persian,Persian,23,cat,500,375,1.3333,RGB,trainval
+Persian_125,data/raw/oxford-iiit-pet/images/Persian_125.jpg,Persian,Persian,23,cat,500,333,1.5015,RGB,trainval
+Persian_133,data/raw/oxford-iiit-pet/images/Persian_133.jpg,Persian,Persian,23,cat,500,313,1.5974,RGB,trainval
+Persian_161,data/raw/oxford-iiit-pet/images/Persian_161.jpg,Persian,Persian,23,cat,500,395,1.2658,RGB,trainval
+Persian_171,data/raw/oxford-iiit-pet/images/Persian_171.jpg,Persian,Persian,23,cat,500,500,1.0,RGB,trainval
+Persian_176,data/raw/oxford-iiit-pet/images/Persian_176.jpg,Persian,Persian,23,cat,500,369,1.355,RGB,trainval
+Persian_19,data/raw/oxford-iiit-pet/images/Persian_19.jpg,Persian,Persian,23,cat,375,500,0.75,RGB,trainval
+Persian_190,data/raw/oxford-iiit-pet/images/Persian_190.jpg,Persian,Persian,23,cat,333,500,0.666,RGB,trainval
+Persian_195,data/raw/oxford-iiit-pet/images/Persian_195.jpg,Persian,Persian,23,cat,484,500,0.968,RGB,trainval
+Persian_20,data/raw/oxford-iiit-pet/images/Persian_20.jpg,Persian,Persian,23,cat,500,375,1.3333,RGB,trainval
+Persian_201,data/raw/oxford-iiit-pet/images/Persian_201.jpg,Persian,Persian,23,cat,500,348,1.4368,RGB,trainval
+Persian_206,data/raw/oxford-iiit-pet/images/Persian_206.jpg,Persian,Persian,23,cat,300,225,1.3333,RGB,trainval
+Persian_217,data/raw/oxford-iiit-pet/images/Persian_217.jpg,Persian,Persian,23,cat,300,226,1.3274,RGB,trainval
+pomeranian_101,data/raw/oxford-iiit-pet/images/pomeranian_101.jpg,pomeranian,Pomeranian,24,dog,500,375,1.3333,RGB,trainval
+pomeranian_105,data/raw/oxford-iiit-pet/images/pomeranian_105.jpg,pomeranian,Pomeranian,24,dog,375,500,0.75,RGB,trainval
+pomeranian_110,data/raw/oxford-iiit-pet/images/pomeranian_110.jpg,pomeranian,Pomeranian,24,dog,500,333,1.5015,RGB,trainval
+pomeranian_111,data/raw/oxford-iiit-pet/images/pomeranian_111.jpg,pomeranian,Pomeranian,24,dog,300,253,1.1858,RGB,trainval
+pomeranian_116,data/raw/oxford-iiit-pet/images/pomeranian_116.jpg,pomeranian,Pomeranian,24,dog,225,300,0.75,RGB,trainval
+pomeranian_118,data/raw/oxford-iiit-pet/images/pomeranian_118.jpg,pomeranian,Pomeranian,24,dog,300,266,1.1278,RGB,trainval
+pomeranian_122,data/raw/oxford-iiit-pet/images/pomeranian_122.jpg,pomeranian,Pomeranian,24,dog,300,294,1.0204,RGB,trainval
+pomeranian_128,data/raw/oxford-iiit-pet/images/pomeranian_128.jpg,pomeranian,Pomeranian,24,dog,204,300,0.68,RGB,trainval
+pomeranian_129,data/raw/oxford-iiit-pet/images/pomeranian_129.jpg,pomeranian,Pomeranian,24,dog,300,267,1.1236,RGB,trainval
+pomeranian_139,data/raw/oxford-iiit-pet/images/pomeranian_139.jpg,pomeranian,Pomeranian,24,dog,225,300,0.75,RGB,trainval
+pomeranian_140,data/raw/oxford-iiit-pet/images/pomeranian_140.jpg,pomeranian,Pomeranian,24,dog,300,225,1.3333,RGB,trainval
+pomeranian_154,data/raw/oxford-iiit-pet/images/pomeranian_154.jpg,pomeranian,Pomeranian,24,dog,288,216,1.3333,RGB,trainval
+pomeranian_157,data/raw/oxford-iiit-pet/images/pomeranian_157.jpg,pomeranian,Pomeranian,24,dog,200,300,0.6667,RGB,trainval
+pomeranian_161,data/raw/oxford-iiit-pet/images/pomeranian_161.jpg,pomeranian,Pomeranian,24,dog,300,200,1.5,RGB,trainval
+pomeranian_170,data/raw/oxford-iiit-pet/images/pomeranian_170.jpg,pomeranian,Pomeranian,24,dog,225,300,0.75,RGB,trainval
+pomeranian_171,data/raw/oxford-iiit-pet/images/pomeranian_171.jpg,pomeranian,Pomeranian,24,dog,225,300,0.75,RGB,trainval
+pomeranian_183,data/raw/oxford-iiit-pet/images/pomeranian_183.jpg,pomeranian,Pomeranian,24,dog,300,225,1.3333,RGB,trainval
+pomeranian_184,data/raw/oxford-iiit-pet/images/pomeranian_184.jpg,pomeranian,Pomeranian,24,dog,281,243,1.1564,RGB,trainval
+pomeranian_186,data/raw/oxford-iiit-pet/images/pomeranian_186.jpg,pomeranian,Pomeranian,24,dog,300,225,1.3333,RGB,trainval
+pomeranian_190,data/raw/oxford-iiit-pet/images/pomeranian_190.jpg,pomeranian,Pomeranian,24,dog,300,296,1.0135,RGB,trainval
+pug_100,data/raw/oxford-iiit-pet/images/pug_100.jpg,pug,Pug,25,dog,333,500,0.666,RGB,trainval
+pug_101,data/raw/oxford-iiit-pet/images/pug_101.jpg,pug,Pug,25,dog,500,333,1.5015,RGB,trainval
+pug_108,data/raw/oxford-iiit-pet/images/pug_108.jpg,pug,Pug,25,dog,375,500,0.75,RGB,trainval
+pug_109,data/raw/oxford-iiit-pet/images/pug_109.jpg,pug,Pug,25,dog,375,500,0.75,RGB,trainval
+pug_11,data/raw/oxford-iiit-pet/images/pug_11.jpg,pug,Pug,25,dog,500,333,1.5015,RGB,trainval
+pug_111,data/raw/oxford-iiit-pet/images/pug_111.jpg,pug,Pug,25,dog,445,500,0.89,RGB,trainval
+pug_116,data/raw/oxford-iiit-pet/images/pug_116.jpg,pug,Pug,25,dog,500,333,1.5015,RGB,trainval
+pug_127,data/raw/oxford-iiit-pet/images/pug_127.jpg,pug,Pug,25,dog,300,269,1.1152,RGB,trainval
+pug_135,data/raw/oxford-iiit-pet/images/pug_135.jpg,pug,Pug,25,dog,208,300,0.6933,RGB,trainval
+pug_138,data/raw/oxford-iiit-pet/images/pug_138.jpg,pug,Pug,25,dog,300,262,1.145,RGB,trainval
+pug_139,data/raw/oxford-iiit-pet/images/pug_139.jpg,pug,Pug,25,dog,300,235,1.2766,RGB,trainval
+pug_144,data/raw/oxford-iiit-pet/images/pug_144.jpg,pug,Pug,25,dog,197,300,0.6567,RGB,trainval
+pug_148,data/raw/oxford-iiit-pet/images/pug_148.jpg,pug,Pug,25,dog,300,200,1.5,RGB,trainval
+pug_15,data/raw/oxford-iiit-pet/images/pug_15.jpg,pug,Pug,25,dog,500,500,1.0,RGB,trainval
+pug_154,data/raw/oxford-iiit-pet/images/pug_154.jpg,pug,Pug,25,dog,300,225,1.3333,RGB,trainval
+pug_156,data/raw/oxford-iiit-pet/images/pug_156.jpg,pug,Pug,25,dog,300,225,1.3333,RGB,trainval
+pug_18,data/raw/oxford-iiit-pet/images/pug_18.jpg,pug,Pug,25,dog,500,375,1.3333,RGB,trainval
+pug_186,data/raw/oxford-iiit-pet/images/pug_186.jpg,pug,Pug,25,dog,261,300,0.87,RGB,trainval
+pug_188,data/raw/oxford-iiit-pet/images/pug_188.jpg,pug,Pug,25,dog,300,215,1.3953,RGB,trainval
+pug_191,data/raw/oxford-iiit-pet/images/pug_191.jpg,pug,Pug,25,dog,300,225,1.3333,RGB,trainval
+Ragdoll_1,data/raw/oxford-iiit-pet/images/Ragdoll_1.jpg,Ragdoll,Ragdoll,26,cat,183,275,0.6655,RGB,trainval
+Ragdoll_111,data/raw/oxford-iiit-pet/images/Ragdoll_111.jpg,Ragdoll,Ragdoll,26,cat,332,500,0.664,RGB,trainval
+Ragdoll_112,data/raw/oxford-iiit-pet/images/Ragdoll_112.jpg,Ragdoll,Ragdoll,26,cat,500,481,1.0395,RGB,trainval
+Ragdoll_116,data/raw/oxford-iiit-pet/images/Ragdoll_116.jpg,Ragdoll,Ragdoll,26,cat,500,333,1.5015,RGB,trainval
+Ragdoll_118,data/raw/oxford-iiit-pet/images/Ragdoll_118.jpg,Ragdoll,Ragdoll,26,cat,500,353,1.4164,RGB,trainval
+Ragdoll_119,data/raw/oxford-iiit-pet/images/Ragdoll_119.jpg,Ragdoll,Ragdoll,26,cat,500,375,1.3333,RGB,trainval
+Ragdoll_125,data/raw/oxford-iiit-pet/images/Ragdoll_125.jpg,Ragdoll,Ragdoll,26,cat,375,500,0.75,RGB,trainval
+Ragdoll_128,data/raw/oxford-iiit-pet/images/Ragdoll_128.jpg,Ragdoll,Ragdoll,26,cat,500,333,1.5015,RGB,trainval
+Ragdoll_132,data/raw/oxford-iiit-pet/images/Ragdoll_132.jpg,Ragdoll,Ragdoll,26,cat,500,375,1.3333,RGB,trainval
+Ragdoll_134,data/raw/oxford-iiit-pet/images/Ragdoll_134.jpg,Ragdoll,Ragdoll,26,cat,334,500,0.668,RGB,trainval
+Ragdoll_141,data/raw/oxford-iiit-pet/images/Ragdoll_141.jpg,Ragdoll,Ragdoll,26,cat,300,500,0.6,RGB,trainval
+Ragdoll_146,data/raw/oxford-iiit-pet/images/Ragdoll_146.jpg,Ragdoll,Ragdoll,26,cat,500,375,1.3333,RGB,trainval
+Ragdoll_153,data/raw/oxford-iiit-pet/images/Ragdoll_153.jpg,Ragdoll,Ragdoll,26,cat,500,415,1.2048,RGB,trainval
+Ragdoll_158,data/raw/oxford-iiit-pet/images/Ragdoll_158.jpg,Ragdoll,Ragdoll,26,cat,500,378,1.3228,RGB,trainval
+Ragdoll_162,data/raw/oxford-iiit-pet/images/Ragdoll_162.jpg,Ragdoll,Ragdoll,26,cat,500,375,1.3333,RGB,trainval
+Ragdoll_176,data/raw/oxford-iiit-pet/images/Ragdoll_176.jpg,Ragdoll,Ragdoll,26,cat,500,307,1.6287,RGB,trainval
+Ragdoll_181,data/raw/oxford-iiit-pet/images/Ragdoll_181.jpg,Ragdoll,Ragdoll,26,cat,500,333,1.5015,RGB,trainval
+Ragdoll_187,data/raw/oxford-iiit-pet/images/Ragdoll_187.jpg,Ragdoll,Ragdoll,26,cat,500,333,1.5015,RGB,trainval
+Ragdoll_201,data/raw/oxford-iiit-pet/images/Ragdoll_201.jpg,Ragdoll,Ragdoll,26,cat,500,375,1.3333,RGB,trainval
+Ragdoll_202,data/raw/oxford-iiit-pet/images/Ragdoll_202.jpg,Ragdoll,Ragdoll,26,cat,500,375,1.3333,RGB,trainval
+Russian_Blue_10,data/raw/oxford-iiit-pet/images/Russian_Blue_10.jpg,Russian_Blue,Russian Blue,27,cat,233,350,0.6657,RGB,trainval
+Russian_Blue_103,data/raw/oxford-iiit-pet/images/Russian_Blue_103.jpg,Russian_Blue,Russian Blue,27,cat,500,375,1.3333,RGB,trainval
+Russian_Blue_115,data/raw/oxford-iiit-pet/images/Russian_Blue_115.jpg,Russian_Blue,Russian Blue,27,cat,332,500,0.664,RGB,trainval
+Russian_Blue_119,data/raw/oxford-iiit-pet/images/Russian_Blue_119.jpg,Russian_Blue,Russian Blue,27,cat,500,375,1.3333,RGB,trainval
+Russian_Blue_120,data/raw/oxford-iiit-pet/images/Russian_Blue_120.jpg,Russian_Blue,Russian Blue,27,cat,500,375,1.3333,RGB,trainval
+Russian_Blue_124,data/raw/oxford-iiit-pet/images/Russian_Blue_124.jpg,Russian_Blue,Russian Blue,27,cat,500,375,1.3333,RGB,trainval
+Russian_Blue_127,data/raw/oxford-iiit-pet/images/Russian_Blue_127.jpg,Russian_Blue,Russian Blue,27,cat,333,500,0.666,RGB,trainval
+Russian_Blue_13,data/raw/oxford-iiit-pet/images/Russian_Blue_13.jpg,Russian_Blue,Russian Blue,27,cat,600,900,0.6667,RGB,trainval
+Russian_Blue_139,data/raw/oxford-iiit-pet/images/Russian_Blue_139.jpg,Russian_Blue,Russian Blue,27,cat,500,333,1.5015,RGB,trainval
+Russian_Blue_155,data/raw/oxford-iiit-pet/images/Russian_Blue_155.jpg,Russian_Blue,Russian Blue,27,cat,334,500,0.668,RGB,trainval
+Russian_Blue_157,data/raw/oxford-iiit-pet/images/Russian_Blue_157.jpg,Russian_Blue,Russian Blue,27,cat,333,500,0.666,RGB,trainval
+Russian_Blue_159,data/raw/oxford-iiit-pet/images/Russian_Blue_159.jpg,Russian_Blue,Russian Blue,27,cat,500,334,1.497,RGB,trainval
+Russian_Blue_172,data/raw/oxford-iiit-pet/images/Russian_Blue_172.jpg,Russian_Blue,Russian Blue,27,cat,333,500,0.666,RGB,trainval
+Russian_Blue_176,data/raw/oxford-iiit-pet/images/Russian_Blue_176.jpg,Russian_Blue,Russian Blue,27,cat,500,375,1.3333,RGB,trainval
+Russian_Blue_177,data/raw/oxford-iiit-pet/images/Russian_Blue_177.jpg,Russian_Blue,Russian Blue,27,cat,500,281,1.7794,RGB,trainval
+Russian_Blue_184,data/raw/oxford-iiit-pet/images/Russian_Blue_184.jpg,Russian_Blue,Russian Blue,27,cat,500,314,1.5924,RGB,trainval
+Russian_Blue_186,data/raw/oxford-iiit-pet/images/Russian_Blue_186.jpg,Russian_Blue,Russian Blue,27,cat,355,500,0.71,RGB,trainval
+Russian_Blue_194,data/raw/oxford-iiit-pet/images/Russian_Blue_194.jpg,Russian_Blue,Russian Blue,27,cat,500,375,1.3333,RGB,trainval
+Russian_Blue_197,data/raw/oxford-iiit-pet/images/Russian_Blue_197.jpg,Russian_Blue,Russian Blue,27,cat,500,442,1.1312,RGB,trainval
+Russian_Blue_200,data/raw/oxford-iiit-pet/images/Russian_Blue_200.jpg,Russian_Blue,Russian Blue,27,cat,500,334,1.497,RGB,trainval
+saint_bernard_100,data/raw/oxford-iiit-pet/images/saint_bernard_100.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_103,data/raw/oxford-iiit-pet/images/saint_bernard_103.jpg,saint_bernard,Saint Bernard,28,dog,500,334,1.497,RGB,trainval
+saint_bernard_104,data/raw/oxford-iiit-pet/images/saint_bernard_104.jpg,saint_bernard,Saint Bernard,28,dog,412,500,0.824,RGB,trainval
+saint_bernard_119,data/raw/oxford-iiit-pet/images/saint_bernard_119.jpg,saint_bernard,Saint Bernard,28,dog,500,333,1.5015,RGB,trainval
+saint_bernard_121,data/raw/oxford-iiit-pet/images/saint_bernard_121.jpg,saint_bernard,Saint Bernard,28,dog,375,500,0.75,RGB,trainval
+saint_bernard_131,data/raw/oxford-iiit-pet/images/saint_bernard_131.jpg,saint_bernard,Saint Bernard,28,dog,500,333,1.5015,RGB,trainval
+saint_bernard_133,data/raw/oxford-iiit-pet/images/saint_bernard_133.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_135,data/raw/oxford-iiit-pet/images/saint_bernard_135.jpg,saint_bernard,Saint Bernard,28,dog,500,321,1.5576,RGB,trainval
+saint_bernard_137,data/raw/oxford-iiit-pet/images/saint_bernard_137.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_141,data/raw/oxford-iiit-pet/images/saint_bernard_141.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_144,data/raw/oxford-iiit-pet/images/saint_bernard_144.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_149,data/raw/oxford-iiit-pet/images/saint_bernard_149.jpg,saint_bernard,Saint Bernard,28,dog,405,500,0.81,RGB,trainval
+saint_bernard_151,data/raw/oxford-iiit-pet/images/saint_bernard_151.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_158,data/raw/oxford-iiit-pet/images/saint_bernard_158.jpg,saint_bernard,Saint Bernard,28,dog,307,500,0.614,RGB,trainval
+saint_bernard_163,data/raw/oxford-iiit-pet/images/saint_bernard_163.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_167,data/raw/oxford-iiit-pet/images/saint_bernard_167.jpg,saint_bernard,Saint Bernard,28,dog,500,333,1.5015,RGB,trainval
+saint_bernard_176,data/raw/oxford-iiit-pet/images/saint_bernard_176.jpg,saint_bernard,Saint Bernard,28,dog,500,375,1.3333,RGB,trainval
+saint_bernard_181,data/raw/oxford-iiit-pet/images/saint_bernard_181.jpg,saint_bernard,Saint Bernard,28,dog,500,328,1.5244,RGB,trainval
+saint_bernard_183,data/raw/oxford-iiit-pet/images/saint_bernard_183.jpg,saint_bernard,Saint Bernard,28,dog,500,333,1.5015,RGB,trainval
+saint_bernard_190,data/raw/oxford-iiit-pet/images/saint_bernard_190.jpg,saint_bernard,Saint Bernard,28,dog,375,500,0.75,RGB,trainval
+samoyed_101,data/raw/oxford-iiit-pet/images/samoyed_101.jpg,samoyed,Samoyed,29,dog,500,375,1.3333,RGB,trainval
+samoyed_104,data/raw/oxford-iiit-pet/images/samoyed_104.jpg,samoyed,Samoyed,29,dog,500,333,1.5015,RGB,trainval
+samoyed_11,data/raw/oxford-iiit-pet/images/samoyed_11.jpg,samoyed,Samoyed,29,dog,325,500,0.65,RGB,trainval
+samoyed_114,data/raw/oxford-iiit-pet/images/samoyed_114.jpg,samoyed,Samoyed,29,dog,500,375,1.3333,RGB,trainval
+samoyed_115,data/raw/oxford-iiit-pet/images/samoyed_115.jpg,samoyed,Samoyed,29,dog,500,333,1.5015,RGB,trainval
+samoyed_134,data/raw/oxford-iiit-pet/images/samoyed_134.jpg,samoyed,Samoyed,29,dog,375,500,0.75,RGB,trainval
+samoyed_135,data/raw/oxford-iiit-pet/images/samoyed_135.jpg,samoyed,Samoyed,29,dog,500,375,1.3333,RGB,trainval
+samoyed_136,data/raw/oxford-iiit-pet/images/samoyed_136.jpg,samoyed,Samoyed,29,dog,500,375,1.3333,RGB,trainval
+samoyed_146,data/raw/oxford-iiit-pet/images/samoyed_146.jpg,samoyed,Samoyed,29,dog,500,375,1.3333,RGB,trainval
+samoyed_15,data/raw/oxford-iiit-pet/images/samoyed_15.jpg,samoyed,Samoyed,29,dog,377,500,0.754,RGB,trainval
+samoyed_151,data/raw/oxford-iiit-pet/images/samoyed_151.jpg,samoyed,Samoyed,29,dog,500,335,1.4925,RGB,trainval
+samoyed_154,data/raw/oxford-iiit-pet/images/samoyed_154.jpg,samoyed,Samoyed,29,dog,500,333,1.5015,RGB,trainval
+samoyed_159,data/raw/oxford-iiit-pet/images/samoyed_159.jpg,samoyed,Samoyed,29,dog,500,333,1.5015,RGB,trainval
+samoyed_163,data/raw/oxford-iiit-pet/images/samoyed_163.jpg,samoyed,Samoyed,29,dog,500,333,1.5015,RGB,trainval
+samoyed_167,data/raw/oxford-iiit-pet/images/samoyed_167.jpg,samoyed,Samoyed,29,dog,500,335,1.4925,RGB,trainval
+samoyed_169,data/raw/oxford-iiit-pet/images/samoyed_169.jpg,samoyed,Samoyed,29,dog,500,333,1.5015,RGB,trainval
+samoyed_177,data/raw/oxford-iiit-pet/images/samoyed_177.jpg,samoyed,Samoyed,29,dog,500,334,1.497,RGB,trainval
+samoyed_18,data/raw/oxford-iiit-pet/images/samoyed_18.jpg,samoyed,Samoyed,29,dog,500,333,1.5015,RGB,trainval
+samoyed_186,data/raw/oxford-iiit-pet/images/samoyed_186.jpg,samoyed,Samoyed,29,dog,334,500,0.668,RGB,trainval
+samoyed_189,data/raw/oxford-iiit-pet/images/samoyed_189.jpg,samoyed,Samoyed,29,dog,375,500,0.75,RGB,trainval
+scottish_terrier_10,data/raw/oxford-iiit-pet/images/scottish_terrier_10.jpg,scottish_terrier,Scottish Terrier,30,dog,500,335,1.4925,RGB,trainval
+scottish_terrier_100,data/raw/oxford-iiit-pet/images/scottish_terrier_100.jpg,scottish_terrier,Scottish Terrier,30,dog,500,375,1.3333,RGB,trainval
+scottish_terrier_102,data/raw/oxford-iiit-pet/images/scottish_terrier_102.jpg,scottish_terrier,Scottish Terrier,30,dog,500,332,1.506,RGB,trainval
+scottish_terrier_103,data/raw/oxford-iiit-pet/images/scottish_terrier_103.jpg,scottish_terrier,Scottish Terrier,30,dog,500,365,1.3699,RGB,trainval
+scottish_terrier_108,data/raw/oxford-iiit-pet/images/scottish_terrier_108.jpg,scottish_terrier,Scottish Terrier,30,dog,500,375,1.3333,RGB,trainval
+scottish_terrier_110,data/raw/oxford-iiit-pet/images/scottish_terrier_110.jpg,scottish_terrier,Scottish Terrier,30,dog,500,333,1.5015,RGB,trainval
+scottish_terrier_111,data/raw/oxford-iiit-pet/images/scottish_terrier_111.jpg,scottish_terrier,Scottish Terrier,30,dog,500,376,1.3298,RGB,trainval
+scottish_terrier_114,data/raw/oxford-iiit-pet/images/scottish_terrier_114.jpg,scottish_terrier,Scottish Terrier,30,dog,391,500,0.782,RGB,trainval
+scottish_terrier_117,data/raw/oxford-iiit-pet/images/scottish_terrier_117.jpg,scottish_terrier,Scottish Terrier,30,dog,381,480,0.7937,RGB,trainval
+scottish_terrier_119,data/raw/oxford-iiit-pet/images/scottish_terrier_119.jpg,scottish_terrier,Scottish Terrier,30,dog,500,416,1.2019,RGB,trainval
+scottish_terrier_122,data/raw/oxford-iiit-pet/images/scottish_terrier_122.jpg,scottish_terrier,Scottish Terrier,30,dog,449,439,1.0228,RGB,trainval
+scottish_terrier_124,data/raw/oxford-iiit-pet/images/scottish_terrier_124.jpg,scottish_terrier,Scottish Terrier,30,dog,375,500,0.75,RGB,trainval
+scottish_terrier_125,data/raw/oxford-iiit-pet/images/scottish_terrier_125.jpg,scottish_terrier,Scottish Terrier,30,dog,500,375,1.3333,RGB,trainval
+scottish_terrier_127,data/raw/oxford-iiit-pet/images/scottish_terrier_127.jpg,scottish_terrier,Scottish Terrier,30,dog,375,500,0.75,RGB,trainval
+scottish_terrier_129,data/raw/oxford-iiit-pet/images/scottish_terrier_129.jpg,scottish_terrier,Scottish Terrier,30,dog,500,335,1.4925,RGB,trainval
+scottish_terrier_130,data/raw/oxford-iiit-pet/images/scottish_terrier_130.jpg,scottish_terrier,Scottish Terrier,30,dog,500,375,1.3333,RGB,trainval
+scottish_terrier_141,data/raw/oxford-iiit-pet/images/scottish_terrier_141.jpg,scottish_terrier,Scottish Terrier,30,dog,375,500,0.75,RGB,trainval
+scottish_terrier_153,data/raw/oxford-iiit-pet/images/scottish_terrier_153.jpg,scottish_terrier,Scottish Terrier,30,dog,332,500,0.664,RGB,trainval
+scottish_terrier_157,data/raw/oxford-iiit-pet/images/scottish_terrier_157.jpg,scottish_terrier,Scottish Terrier,30,dog,500,375,1.3333,RGB,trainval
+scottish_terrier_162,data/raw/oxford-iiit-pet/images/scottish_terrier_162.jpg,scottish_terrier,Scottish Terrier,30,dog,500,375,1.3333,RGB,trainval
+shiba_inu_105,data/raw/oxford-iiit-pet/images/shiba_inu_105.jpg,shiba_inu,Shiba Inu,31,dog,500,375,1.3333,RGB,trainval
+shiba_inu_112,data/raw/oxford-iiit-pet/images/shiba_inu_112.jpg,shiba_inu,Shiba Inu,31,dog,500,375,1.3333,RGB,trainval
+shiba_inu_117,data/raw/oxford-iiit-pet/images/shiba_inu_117.jpg,shiba_inu,Shiba Inu,31,dog,500,342,1.462,RGB,trainval
+shiba_inu_120,data/raw/oxford-iiit-pet/images/shiba_inu_120.jpg,shiba_inu,Shiba Inu,31,dog,500,437,1.1442,RGB,trainval
+shiba_inu_122,data/raw/oxford-iiit-pet/images/shiba_inu_122.jpg,shiba_inu,Shiba Inu,31,dog,327,500,0.654,RGB,trainval
+shiba_inu_127,data/raw/oxford-iiit-pet/images/shiba_inu_127.jpg,shiba_inu,Shiba Inu,31,dog,332,500,0.664,RGB,trainval
+shiba_inu_131,data/raw/oxford-iiit-pet/images/shiba_inu_131.jpg,shiba_inu,Shiba Inu,31,dog,500,409,1.2225,RGB,trainval
+shiba_inu_134,data/raw/oxford-iiit-pet/images/shiba_inu_134.jpg,shiba_inu,Shiba Inu,31,dog,334,500,0.668,RGB,trainval
+shiba_inu_136,data/raw/oxford-iiit-pet/images/shiba_inu_136.jpg,shiba_inu,Shiba Inu,31,dog,500,375,1.3333,RGB,trainval
+shiba_inu_142,data/raw/oxford-iiit-pet/images/shiba_inu_142.jpg,shiba_inu,Shiba Inu,31,dog,500,334,1.497,RGB,trainval
+shiba_inu_15,data/raw/oxford-iiit-pet/images/shiba_inu_15.jpg,shiba_inu,Shiba Inu,31,dog,500,333,1.5015,RGB,trainval
+shiba_inu_157,data/raw/oxford-iiit-pet/images/shiba_inu_157.jpg,shiba_inu,Shiba Inu,31,dog,333,500,0.666,RGB,trainval
+shiba_inu_170,data/raw/oxford-iiit-pet/images/shiba_inu_170.jpg,shiba_inu,Shiba Inu,31,dog,500,422,1.1848,RGB,trainval
+shiba_inu_176,data/raw/oxford-iiit-pet/images/shiba_inu_176.jpg,shiba_inu,Shiba Inu,31,dog,500,333,1.5015,RGB,trainval
+shiba_inu_180,data/raw/oxford-iiit-pet/images/shiba_inu_180.jpg,shiba_inu,Shiba Inu,31,dog,500,375,1.3333,RGB,trainval
+shiba_inu_182,data/raw/oxford-iiit-pet/images/shiba_inu_182.jpg,shiba_inu,Shiba Inu,31,dog,500,444,1.1261,RGB,trainval
+shiba_inu_190,data/raw/oxford-iiit-pet/images/shiba_inu_190.jpg,shiba_inu,Shiba Inu,31,dog,333,500,0.666,RGB,trainval
+shiba_inu_193,data/raw/oxford-iiit-pet/images/shiba_inu_193.jpg,shiba_inu,Shiba Inu,31,dog,356,500,0.712,RGB,trainval
+shiba_inu_196,data/raw/oxford-iiit-pet/images/shiba_inu_196.jpg,shiba_inu,Shiba Inu,31,dog,500,333,1.5015,RGB,trainval
+shiba_inu_199,data/raw/oxford-iiit-pet/images/shiba_inu_199.jpg,shiba_inu,Shiba Inu,31,dog,432,500,0.864,RGB,trainval
+Siamese_100,data/raw/oxford-iiit-pet/images/Siamese_100.jpg,Siamese,Siamese,32,cat,500,375,1.3333,RGB,trainval
+Siamese_103,data/raw/oxford-iiit-pet/images/Siamese_103.jpg,Siamese,Siamese,32,cat,500,310,1.6129,RGB,trainval
+Siamese_106,data/raw/oxford-iiit-pet/images/Siamese_106.jpg,Siamese,Siamese,32,cat,500,375,1.3333,RGB,trainval
+Siamese_127,data/raw/oxford-iiit-pet/images/Siamese_127.jpg,Siamese,Siamese,32,cat,500,334,1.497,RGB,trainval
+Siamese_130,data/raw/oxford-iiit-pet/images/Siamese_130.jpg,Siamese,Siamese,32,cat,500,375,1.3333,RGB,trainval
+Siamese_135,data/raw/oxford-iiit-pet/images/Siamese_135.jpg,Siamese,Siamese,32,cat,500,334,1.497,RGB,trainval
+Siamese_141,data/raw/oxford-iiit-pet/images/Siamese_141.jpg,Siamese,Siamese,32,cat,500,375,1.3333,RGB,trainval
+Siamese_145,data/raw/oxford-iiit-pet/images/Siamese_145.jpg,Siamese,Siamese,32,cat,500,375,1.3333,RGB,trainval
+Siamese_151,data/raw/oxford-iiit-pet/images/Siamese_151.jpg,Siamese,Siamese,32,cat,333,500,0.666,RGB,trainval
+Siamese_157,data/raw/oxford-iiit-pet/images/Siamese_157.jpg,Siamese,Siamese,32,cat,500,375,1.3333,RGB,trainval
+Siamese_161,data/raw/oxford-iiit-pet/images/Siamese_161.jpg,Siamese,Siamese,32,cat,500,375,1.3333,RGB,trainval
+Siamese_17,data/raw/oxford-iiit-pet/images/Siamese_17.jpg,Siamese,Siamese,32,cat,500,500,1.0,RGB,trainval
+Siamese_173,data/raw/oxford-iiit-pet/images/Siamese_173.jpg,Siamese,Siamese,32,cat,354,500,0.708,RGB,trainval
+Siamese_174,data/raw/oxford-iiit-pet/images/Siamese_174.jpg,Siamese,Siamese,32,cat,500,334,1.497,RGB,trainval
+Siamese_179,data/raw/oxford-iiit-pet/images/Siamese_179.jpg,Siamese,Siamese,32,cat,500,439,1.139,RGB,trainval
+Siamese_183,data/raw/oxford-iiit-pet/images/Siamese_183.jpg,Siamese,Siamese,32,cat,500,346,1.4451,RGB,trainval
+Siamese_194,data/raw/oxford-iiit-pet/images/Siamese_194.jpg,Siamese,Siamese,32,cat,500,333,1.5015,RGB,trainval
+Siamese_200,data/raw/oxford-iiit-pet/images/Siamese_200.jpg,Siamese,Siamese,32,cat,375,500,0.75,RGB,trainval
+Siamese_206,data/raw/oxford-iiit-pet/images/Siamese_206.jpg,Siamese,Siamese,32,cat,375,500,0.75,RGB,trainval
+Siamese_207,data/raw/oxford-iiit-pet/images/Siamese_207.jpg,Siamese,Siamese,32,cat,500,333,1.5015,RGB,trainval
+Sphynx_103,data/raw/oxford-iiit-pet/images/Sphynx_103.jpg,Sphynx,Sphynx,33,cat,500,334,1.497,RGB,trainval
+Sphynx_11,data/raw/oxford-iiit-pet/images/Sphynx_11.jpg,Sphynx,Sphynx,33,cat,500,332,1.506,RGB,trainval
+Sphynx_114,data/raw/oxford-iiit-pet/images/Sphynx_114.jpg,Sphynx,Sphynx,33,cat,500,332,1.506,RGB,trainval
+Sphynx_119,data/raw/oxford-iiit-pet/images/Sphynx_119.jpg,Sphynx,Sphynx,33,cat,500,500,1.0,RGB,trainval
+Sphynx_134,data/raw/oxford-iiit-pet/images/Sphynx_134.jpg,Sphynx,Sphynx,33,cat,500,332,1.506,RGB,trainval
+Sphynx_14,data/raw/oxford-iiit-pet/images/Sphynx_14.jpg,Sphynx,Sphynx,33,cat,500,333,1.5015,RGB,trainval
+Sphynx_146,data/raw/oxford-iiit-pet/images/Sphynx_146.jpg,Sphynx,Sphynx,33,cat,380,500,0.76,RGB,trainval
+Sphynx_148,data/raw/oxford-iiit-pet/images/Sphynx_148.jpg,Sphynx,Sphynx,33,cat,500,281,1.7794,RGB,trainval
+Sphynx_15,data/raw/oxford-iiit-pet/images/Sphynx_15.jpg,Sphynx,Sphynx,33,cat,500,349,1.4327,RGB,trainval
+Sphynx_173,data/raw/oxford-iiit-pet/images/Sphynx_173.jpg,Sphynx,Sphynx,33,cat,500,375,1.3333,RGB,trainval
+Sphynx_176,data/raw/oxford-iiit-pet/images/Sphynx_176.jpg,Sphynx,Sphynx,33,cat,330,500,0.66,RGB,trainval
+Sphynx_182,data/raw/oxford-iiit-pet/images/Sphynx_182.jpg,Sphynx,Sphynx,33,cat,300,450,0.6667,RGB,trainval
+Sphynx_183,data/raw/oxford-iiit-pet/images/Sphynx_183.jpg,Sphynx,Sphynx,33,cat,375,500,0.75,RGB,trainval
+Sphynx_184,data/raw/oxford-iiit-pet/images/Sphynx_184.jpg,Sphynx,Sphynx,33,cat,358,500,0.716,RGB,trainval
+Sphynx_185,data/raw/oxford-iiit-pet/images/Sphynx_185.jpg,Sphynx,Sphynx,33,cat,375,500,0.75,RGB,trainval
+Sphynx_186,data/raw/oxford-iiit-pet/images/Sphynx_186.jpg,Sphynx,Sphynx,33,cat,500,375,1.3333,RGB,trainval
+Sphynx_190,data/raw/oxford-iiit-pet/images/Sphynx_190.jpg,Sphynx,Sphynx,33,cat,333,500,0.666,RGB,trainval
+Sphynx_192,data/raw/oxford-iiit-pet/images/Sphynx_192.jpg,Sphynx,Sphynx,33,cat,500,333,1.5015,RGB,trainval
+Sphynx_196,data/raw/oxford-iiit-pet/images/Sphynx_196.jpg,Sphynx,Sphynx,33,cat,375,500,0.75,RGB,trainval
+Sphynx_203,data/raw/oxford-iiit-pet/images/Sphynx_203.jpg,Sphynx,Sphynx,33,cat,332,500,0.664,RGB,trainval
+staffordshire_bull_terrier_1,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_1.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,299,500,0.598,RGB,trainval
+staffordshire_bull_terrier_103,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_103.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,360,480,0.75,RGB,trainval
+staffordshire_bull_terrier_105,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_105.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,429,1.1655,RGB,trainval
+staffordshire_bull_terrier_113,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_113.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_123,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_123.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_124,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_124.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_127,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_127.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_140,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_140.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_141,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_141.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_147,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_147.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,333,1.5015,RGB,trainval
+staffordshire_bull_terrier_149,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_149.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_158,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_158.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_163,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_163.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_167,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_167.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_169,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_169.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_174,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_174.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_189,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_189.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_19,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_19.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,352,1.4205,RGB,trainval
+staffordshire_bull_terrier_196,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_196.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,375,1.3333,RGB,trainval
+staffordshire_bull_terrier_198,data/raw/oxford-iiit-pet/images/staffordshire_bull_terrier_198.jpg,staffordshire_bull_terrier,Staffordshire Bull Terrier,34,dog,500,330,1.5152,RGB,trainval
+wheaten_terrier_113,data/raw/oxford-iiit-pet/images/wheaten_terrier_113.jpg,wheaten_terrier,Wheaten Terrier,35,dog,375,500,0.75,RGB,trainval
+wheaten_terrier_117,data/raw/oxford-iiit-pet/images/wheaten_terrier_117.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,375,1.3333,RGB,trainval
+wheaten_terrier_12,data/raw/oxford-iiit-pet/images/wheaten_terrier_12.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,333,1.5015,RGB,trainval
+wheaten_terrier_120,data/raw/oxford-iiit-pet/images/wheaten_terrier_120.jpg,wheaten_terrier,Wheaten Terrier,35,dog,432,348,1.2414,RGB,trainval
+wheaten_terrier_123,data/raw/oxford-iiit-pet/images/wheaten_terrier_123.jpg,wheaten_terrier,Wheaten Terrier,35,dog,459,500,0.918,RGB,trainval
+wheaten_terrier_124,data/raw/oxford-iiit-pet/images/wheaten_terrier_124.jpg,wheaten_terrier,Wheaten Terrier,35,dog,464,500,0.928,RGB,trainval
+wheaten_terrier_14,data/raw/oxford-iiit-pet/images/wheaten_terrier_14.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,334,1.497,RGB,trainval
+wheaten_terrier_143,data/raw/oxford-iiit-pet/images/wheaten_terrier_143.jpg,wheaten_terrier,Wheaten Terrier,35,dog,375,500,0.75,RGB,trainval
+wheaten_terrier_146,data/raw/oxford-iiit-pet/images/wheaten_terrier_146.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,333,1.5015,RGB,trainval
+wheaten_terrier_147,data/raw/oxford-iiit-pet/images/wheaten_terrier_147.jpg,wheaten_terrier,Wheaten Terrier,35,dog,333,500,0.666,RGB,trainval
+wheaten_terrier_148,data/raw/oxford-iiit-pet/images/wheaten_terrier_148.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,333,1.5015,RGB,trainval
+wheaten_terrier_156,data/raw/oxford-iiit-pet/images/wheaten_terrier_156.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,375,1.3333,RGB,trainval
+wheaten_terrier_158,data/raw/oxford-iiit-pet/images/wheaten_terrier_158.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,375,1.3333,RGB,trainval
+wheaten_terrier_163,data/raw/oxford-iiit-pet/images/wheaten_terrier_163.jpg,wheaten_terrier,Wheaten Terrier,35,dog,375,500,0.75,RGB,trainval
+wheaten_terrier_168,data/raw/oxford-iiit-pet/images/wheaten_terrier_168.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,330,1.5152,RGB,trainval
+wheaten_terrier_17,data/raw/oxford-iiit-pet/images/wheaten_terrier_17.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,332,1.506,RGB,trainval
+wheaten_terrier_170,data/raw/oxford-iiit-pet/images/wheaten_terrier_170.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,330,1.5152,RGB,trainval
+wheaten_terrier_173,data/raw/oxford-iiit-pet/images/wheaten_terrier_173.jpg,wheaten_terrier,Wheaten Terrier,35,dog,330,500,0.66,RGB,trainval
+wheaten_terrier_184,data/raw/oxford-iiit-pet/images/wheaten_terrier_184.jpg,wheaten_terrier,Wheaten Terrier,35,dog,330,500,0.66,RGB,trainval
+wheaten_terrier_187,data/raw/oxford-iiit-pet/images/wheaten_terrier_187.jpg,wheaten_terrier,Wheaten Terrier,35,dog,500,330,1.5152,RGB,trainval
+yorkshire_terrier_107,data/raw/oxford-iiit-pet/images/yorkshire_terrier_107.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,333,500,0.666,RGB,trainval
+yorkshire_terrier_111,data/raw/oxford-iiit-pet/images/yorkshire_terrier_111.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,333,500,0.666,RGB,trainval
+yorkshire_terrier_114,data/raw/oxford-iiit-pet/images/yorkshire_terrier_114.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,300,225,1.3333,RGB,trainval
+yorkshire_terrier_115,data/raw/oxford-iiit-pet/images/yorkshire_terrier_115.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,225,300,0.75,RGB,trainval
+yorkshire_terrier_128,data/raw/oxford-iiit-pet/images/yorkshire_terrier_128.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,300,225,1.3333,RGB,trainval
+yorkshire_terrier_130,data/raw/oxford-iiit-pet/images/yorkshire_terrier_130.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,173,200,0.865,RGB,trainval
+yorkshire_terrier_135,data/raw/oxford-iiit-pet/images/yorkshire_terrier_135.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,300,225,1.3333,RGB,trainval
+yorkshire_terrier_136,data/raw/oxford-iiit-pet/images/yorkshire_terrier_136.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,300,225,1.3333,RGB,trainval
+yorkshire_terrier_14,data/raw/oxford-iiit-pet/images/yorkshire_terrier_14.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,356,500,0.712,RGB,trainval
+yorkshire_terrier_15,data/raw/oxford-iiit-pet/images/yorkshire_terrier_15.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,480,500,0.96,RGB,trainval
+yorkshire_terrier_150,data/raw/oxford-iiit-pet/images/yorkshire_terrier_150.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,300,199,1.5075,RGB,trainval
+yorkshire_terrier_154,data/raw/oxford-iiit-pet/images/yorkshire_terrier_154.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,300,226,1.3274,RGB,trainval
+yorkshire_terrier_155,data/raw/oxford-iiit-pet/images/yorkshire_terrier_155.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,300,225,1.3333,RGB,trainval
+yorkshire_terrier_160,data/raw/oxford-iiit-pet/images/yorkshire_terrier_160.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,500,382,1.3089,RGB,trainval
+yorkshire_terrier_170,data/raw/oxford-iiit-pet/images/yorkshire_terrier_170.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,500,333,1.5015,RGB,trainval
+yorkshire_terrier_175,data/raw/oxford-iiit-pet/images/yorkshire_terrier_175.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,500,375,1.3333,RGB,trainval
+yorkshire_terrier_182,data/raw/oxford-iiit-pet/images/yorkshire_terrier_182.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,500,375,1.3333,RGB,trainval
+yorkshire_terrier_185,data/raw/oxford-iiit-pet/images/yorkshire_terrier_185.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,375,500,0.75,RGB,trainval
+yorkshire_terrier_188,data/raw/oxford-iiit-pet/images/yorkshire_terrier_188.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,500,334,1.497,RGB,trainval
+yorkshire_terrier_189,data/raw/oxford-iiit-pet/images/yorkshire_terrier_189.jpg,yorkshire_terrier,Yorkshire Terrier,36,dog,500,334,1.497,RGB,trainval

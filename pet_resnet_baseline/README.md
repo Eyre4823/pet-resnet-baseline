@@ -110,3 +110,30 @@ logits, features = model(images, return_features=True)
 - **给 2 号（模型与训练方法改进）**：直接使用 `data/splits/*.csv` 统一划分，重点围绕 `outputs/similar_breeds/similar_breeds_final.csv` 中的高混淆品种对设计细粒度方法，并与 `outputs/metrics/baseline_overall_metrics.json` 对比提升幅度。
 - **给 3 号（判别区域可视化与局部遮挡验证）**：加载 `resnet50_baseline_best.pth` 作为对照模型，结合 `outputs/metrics/error_samples_test.csv`（按高置信误判降序排列）开展 Grad-CAM 与局部遮挡敏感性对比实验。
 - **给 4 号（错误样本分析、消融评估与论文撰写）**：直接引用 `outputs/features/resnet50_baseline_features.npz`、`outputs/figures/` 下的高清配图及 `outputs/HANDOFF_REPORT.md` 汇总表。
+
+
+## 已完成的基线实验（2026-12-10）
+
+使用现有 `D:\deeplearning\env` 环境、RTX 4050 Laptop GPU 6GB 完成真实训练与测试。
+
+| 项目 | 结果 |
+| --- | --- |
+| 模型 | ImageNet 预训练 ResNet-50 |
+| 配置 | 最多 20 轮，batch=16，seed=42，AdamW，AMP |
+| 实际训练 | 19 轮，原脚本验证集早停规则，最佳第 13 轮 |
+| 训练耗时 | 19.0 分钟（不含下载、准备和评估） |
+| 数据划分 | Train=2943，Val=736，官方 Test=3669；损坏图片剔除 1 张 |
+| 最佳验证 Top-1 | 94.43% |
+| 测试 Top-1 / Top-5 | 91.77% / 99.10% |
+| 测试 Macro-F1 | 91.67% |
+| 测试错分 | 302 / 3669 |
+
+[完整交接报告](outputs/HANDOFF_REPORT.md) · [总体指标](outputs/metrics/baseline_overall_metrics.json) · [训练历史](outputs/metrics/resnet50_train_history.json)
+
+![训练曲线](outputs/figures/03_resnet50_training_curves.png)
+
+最佳权重位于本机 `outputs/checkpoints/resnet50_baseline_best.pth`，2048 维特征位于 `outputs/features/`。
+原始图片、模型权重与二进制特征未上传；仓库包含统一划分、实际指标、混淆矩阵、错分明细及图表。
+
+这次结果属于单种子整图分类基线。测试集混淆对用于最终错误分析；后续改进方法应使用训练/验证集选择方案，保留测试集用于最终评估。
+细粒度改进、Grad-CAM/遮挡验证与消融实验仍由后续分工完成，不能将本基线交接报告视为整份课程论文。

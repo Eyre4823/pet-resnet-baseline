@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset raw files (体积较大，运行时由脚本自动下载)
+data/raw/
+
+# Large model weights & binary feature caches (建议通过网盘或 Git LFS 共享大文件)
+outputs/checkpoints/*.pth
+outputs/features/*.npz
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Download archives, pretrained weights and transient logs
+data/torch_cache/
+outputs/*log*.txt

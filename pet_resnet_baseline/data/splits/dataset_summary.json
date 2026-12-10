@@ -1,0 +1,30 @@
+{
+  "dataset": "Oxford-IIIT Pet",
+  "seed": 42,
+  "val_ratio": 0.2,
+  "num_classes": 37,
+  "num_cat_breeds": 12,
+  "num_dog_breeds": 25,
+  "counts": {
+    "total_valid": 7349,
+    "train": 2944,
+    "val": 736,
+    "test": 3669,
+    "corrupted_removed": 0,
+    "train_test_overlap_removed": 0
+  },
+  "color_modes": {
+    "RGB": 7346,
+    "RGBA": 3
+  },
+  "resolution_stats": {
+    "width_min": 114,
+    "width_median": 500.0,
+    "width_max": 3264,
+    "height_min": 103,
+    "height_median": 375.0,
+    "height_max": 2606
+  },
+  "non_rgb_count": 3,
+  "note": "所有非 RGB 图像（如 RGBA/L/CMYK）在 Dataset.__getitem__ 中统一 convert('RGB') 处理。"
+}
